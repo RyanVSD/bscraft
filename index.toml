@@ -2,7 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/release.yml"
-hash = "e811e9c27a118418ccea3328b4f0bfb0c944906ca9a0d7af2a36005cc6207a79"
+hash = "16d6618a17b33ea55d7d008b2708fc688ec432057ee4dced35504712d7b9e31b"
+
+[[files]]
+file = "LICENSE"
+hash = "adb86b163fe02494de89856ee5be8321632b5c29f0b37b02e6dee09781725c42"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -2087,7 +2091,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "edf64836e3ce63b748f04fd236f8f6af99aa03c3c87d14bfb1dfd53656789aad"
+hash = "7008e1768bff9f24a96567bcc87a6bac24ea003a638b7e7c9c8d35ee61f3f7d3"
 metafile = true
 
 [[files]]
@@ -2222,4 +2226,4 @@ metafile = true
 
 [[files]]
 file = "packwizignore.txt"
-hash = "d5a2928fb5015f0a403113081e3406534141b3043787d49bb0b669868f169041"
+hash = "fe21b617dfa9379a6b58bf4c3567ba7d09551065820ab22dc8fd241d4b8c1f4a"
