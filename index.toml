@@ -1490,7 +1490,7 @@ hash = "5ea3931a0119ccf5f495db5299be1ef5716f5eed478236fb0ba576b6a9ee8fc0"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "9b5828d2b4e9aa9a5400ccec751edd3f8cd26356fe6bc46cfff7e9e1fca9ba66"
+hash = "547923ccd2f615c40ca4c1993757c4e4d04c364da1e5392f3f75ab17750bf569"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
