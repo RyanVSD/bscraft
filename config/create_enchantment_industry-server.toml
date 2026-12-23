@@ -174,7 +174,7 @@
 		enchantmentMaxLevelExtension = 1
 		#.
 		#If Super Enchanting and Super Forging ignores enchantment compatibility
-		ignoreEnchantmentCompatibility = true
+		ignoreEnchantmentCompatibility = false
 		#.
 		#If Enchantment splitting respects over-capped level
 		splitEnchantmentRespectLevelExtension = false

@@ -514,7 +514,7 @@
 	#Exponential factor for hyper enchanting cost. Increase carefully, makes higher levels MUCH more expensive.
 	# Default: 1.15
 	# Range: 0.0 ~ 100.0
-	catalystHyperExpFactor = 1.15
+	catalystHyperExpFactor = 10.0
 	#Spawner soul cost multiplier
 	# Default: 1
 	# Range: > 0

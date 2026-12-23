@@ -785,26 +785,6 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_q.cfe"
-hash = "7a58f99e1f316c4d694421cb30096f6e262f961cf77c732e5cfd5519bbfa8d5f"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_q.cfs"
-hash = "f40fe27c063744d8e27af0931a445b60804fd940233df4d7e7dd1e0b8b325eb1"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_q.si"
-hash = "633591133be90b4367fe90269c432e9863364415aa9d5b00188b85e78415d921"
-
-[[files]]
-file = "config/ars_nouveau/search_index/segments_r"
-hash = "4ab670946819e9163466ae7ad340472811a2cdbca109cdfca2762e59fb0ec283"
-
-[[files]]
-file = "config/ars_nouveau/search_index/write.lock"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/ars_nouveau/wololo.toml"
 hash = "d97f22e6a2dda9ad91f1dab25b2a700ed87a4d91a9420e576e9516c8476603f4"
 
@@ -994,7 +974,7 @@ hash = "ba7ae48de21489764763fbcfa70a0751114cec08af0d0dfebee03af1f5892ca1"
 
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
-hash = "33a9dbca0cf3e8572343b31546a4b34dee3878d11301556cf1af70dc7dfa565b"
+hash = "9fb276749988a4f629c720b44dfb35c021abf7f795e99b2cc340247b7effffc1"
 
 [[files]]
 file = "config/createbigcannons-client.toml"
@@ -1023,14 +1003,6 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
 hash = "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595"
-
-[[files]]
-file = "config/emi.css"
-hash = "b2fefce8b997851759990d1ec0c71d4be631e435857eb7b19516e4806986ac34"
-
-[[files]]
-file = "config/emi_loot_config.toml"
-hash = "1ceb2f5ec67f2ebbc6919602e6c52002cf0046aec0f0fc8069e092ce042fff94"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1078,7 +1050,7 @@ hash = "cb326e55a4a76c4741c031ce61b48f96b56dbc327792d457f4eb7894d6a0fad7"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "bbeddfedb20d94e14f1de4617ecea1d62fc0a98ce78c8e9e8da7c1140b322711"
+hash = "e642f86f30d7766c386a4b909d350bc8558d7000d62eccb0c8219325830d0430"
 
 [[files]]
 file = "config/idas-neoforge-1_21.toml"
@@ -1171,22 +1143,6 @@ hash = "2c2b4e468c89dd97f9a54625fc4cb179cdda2b6ea5d55ba42d1ab930b35b9c11"
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
 hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
-
-[[files]]
-file = "config/jei/world/server/bscraft-test (100_101_135_6 25569)/bookmarks.json"
-hash = "c204258a94c09fbb825862b94f7f2ee8097eeca2cb34aa51bd4fe920951605d9"
-
-[[files]]
-file = "config/jei/world/server/bscraft-test (100_101_135_6 25569)/lookupHistory.json"
-hash = "08590aaed3a3b24aa8ee737e0aaf7dc0f32e58c1d4a6aab40656b3b66b35ac52"
-
-[[files]]
-file = "config/jei/world/server/bsserver (100_101_135_6 25568)/bookmarks.json"
-hash = "0bc5a70e016161867948acf39563c9b68f1156112676d7f696a6746d6ebb0322"
-
-[[files]]
-file = "config/jei/world/server/bsserver (100_101_135_6 25568)/lookupHistory.json"
-hash = "f5751eb837efeaa6562ff6b4b25ab23bdd4e8b562dcf9b1d070029427cb6bcac"
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -1286,7 +1242,7 @@ hash = "5301b6f30f1cb2e69ca11253e66ee3d3ff4bc4fb31642a7d352930ada0b21be0"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "6b331bcf4d21330a24fdfd9dbe33eb3102447a448f8602eff29737b9fc7989b8"
+hash = "177f919118118a9cbfca637d36bea4c80d21793bcbe48e9ea8a171947c9838f5"
 
 [[files]]
 file = "config/oritech-startup.toml"
@@ -1345,18 +1301,6 @@ file = "config/servercore/optimizations.yml"
 hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
 
 [[files]]
-file = "config/silentgear-client.toml"
-hash = "e79d1931dfddd25dfd2969cc9e45d77b36968aee9d1116fa8c0321b1b99c172a"
-
-[[files]]
-file = "config/silentgear-common.toml"
-hash = "feac9226ac7f3dae077d1214d3ea0dc44bdba33047b829749ad78adff2578817"
-
-[[files]]
-file = "config/silentgearjei-client.toml"
-hash = "bbc21439a0540d2c6f86b82640f8c16a5ac81b6fa96d4f72217561671e8cdeaf"
-
-[[files]]
 file = "config/simpletomb.toml"
 hash = "4e9129dd4819bbac06937bb057f2822115b55155d699359361ded23e962c509f"
 
@@ -1371,10 +1315,6 @@ hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
 [[files]]
 file = "config/simulatedcoasters-common.toml"
 hash = "eb79717404d7274a5bf0c02d1a12c49a68df6f1802180bea557bd44b51a16951"
-
-[[files]]
-file = "config/sodium-fingerprint.json"
-hash = "0c9a0f45122bf3c0351307275a0991fa437e26586c312ebcf86bef6c854dc4e5"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -1405,10 +1345,6 @@ file = "config/sophisticatedstorage-client.toml"
 hash = "45923fce3aebf26b0932687f1f06048fca5f716a865e98edf6066f5f2e99ec30"
 
 [[files]]
-file = "config/sophisticatedstorage-common-1.toml.bak"
-hash = "0c721ecf8a9a6fba8402b7ce73bf8580acdd078e9ac9c3b37c42245ca6d8c4b0"
-
-[[files]]
 file = "config/sophisticatedstorage-common.toml"
 hash = "eb331790fc7ad942fc9b60e0039b6fe7f612e07c61a3ef810e99f15c769c9f1b"
 
@@ -1421,24 +1357,8 @@ file = "config/spark/config.json"
 hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
 
 [[files]]
-file = "config/spark/tmp-client/about.txt"
-hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
-
-[[files]]
-file = "config/spark/tmp/about.txt"
-hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
-
-[[files]]
-file = "config/supplementaries-client-1.toml.bak"
-hash = "05e5e95a563d78317ca78b55038a308db39f1148bf41de2cb3e1c79664ee8492"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
-
-[[files]]
-file = "config/supplementaries-common-1.toml.bak"
-hash = "b022071d06a24e2b02ba79544260bd204071756c17a5be5155342e13e5858377"
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -1453,28 +1373,12 @@ file = "config/terralith.json"
 hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 
 [[files]]
-file = "config/tombstone-client.toml"
-hash = "a5d75697b44476b81a5abdfa2686a9300d6e619a2573a84541de1639874a4487"
-
-[[files]]
-file = "config/tombstone-common.toml"
-hash = "79af0b364c3ac2cd80f29bb3fe2fb3f2fde4712a5599ef3aa9600a6aafb49e6a"
-
-[[files]]
 file = "config/voicechat/category-volumes.properties"
 hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
 
 [[files]]
-file = "config/voicechat/player-volumes.properties"
-hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
-
-[[files]]
 file = "config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
-
-[[files]]
-file = "config/voicechat/username-cache.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
@@ -1483,10 +1387,6 @@ hash = "260b93757b63c8255c87dbed83dcb78a020b44aa55e50a817a7d6be73eb15717"
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "a23c55534c796d5e04d4cba6f8cae3b380a12229d2f7ca5d487c3d191e6d333e"
-
-[[files]]
-file = "config/waystones-common-1.toml.bak"
-hash = "5ea3931a0119ccf5f495db5299be1ef5716f5eed478236fb0ba576b6a9ee8fc0"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -1591,6 +1491,78 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "c8c15cf2324311ff7075030a7de4fa7d807761cf0e6d56669fcb832675c6534d"
+
+[[files]]
+file = "kubejs/data/neovitae/neovitae/sentient_upgrades/arrow_protect.json"
+hash = "0580eb436c035d5ee445f5e9dc6e3281660ae740583b15f8a20a331fbcf2501e"
+
+[[files]]
+file = "kubejs/data/neovitae/neovitae/sentient_upgrades/health.json"
+hash = "de180bcedcb3f83d16ff5d8ee4565f23c3983a222caa85006fe6615e163d31bf"
+
+[[files]]
+file = "kubejs/data/neovitae/neovitae/sentient_upgrades/melee_damage.json"
+hash = "1e3405a1957aceee87fc1963c7200174b0799a37fc3a8a718ee6adf8f88adf2d"
+
+[[files]]
+file = "kubejs/data/neovitae/neovitae/sentient_upgrades/physical_protect.json"
+hash = "b760a81aa96485dcca25ca76cf3effd6a9b079f79ab8309656dcd8e29592e934"
+
+[[files]]
+file = "kubejs/data/neovitae/neovitae/sentient_upgrades/speed.json"
+hash = "d2b99bb9e0334a52d23e2a83b8dfb50671d12c336230a854e71e3d1bd15ce8a8"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/armor.json"
+hash = "bf5b85b8f30c512fcd9988d7bca664e0761e58aea7025571956605c4387510a2"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/attackdamage.json"
+hash = "45a2adf02822f709fcf117a128171deef89d187d108271e1b339e016ccef026c"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/betterarmor.json"
+hash = "df2095bdcc8c87fc07489166e24ae4b442ab5a94a7f054c2c2e1cb58bb37fb91"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/farblockreach.json"
+hash = "97cfc65a0bc3b2e377996c298fcabc54a6c82ce6d31482f035737f9837226660"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/hpboost.json"
+hash = "15241bfd941c52b6c038adf9ba420ddd6fe39e8b452743bdc15fd47af6f7879a"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/hpboostmore.json"
+hash = "bc2cd0d2b40f6fd66edf26caa2222773c463efb93c97df178617ed1db37e86be"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/hpboostultimate.json"
+hash = "4c263a2c589a5b7639266202363ad2075359a124a4ad701ca01711a9eb261476"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/hpboostultra.json"
+hash = "af844e7835913d0053e44208bfa5f7d0a25232600617f6ee4437a7e61db83b30"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/miningspeed.json"
+hash = "5193ddf58130bc60f1d66407ccd25066ba922b5da0f9a20ca5aa494b19f671ff"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/superattackdamage.json"
+hash = "3e85a8f56aea7ad3c298d2948799980409942937195ea8654cad2db4284a6f88"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/superminingspeed.json"
+hash = "fdffeac100b25d545f9cee9b5d64c15b13ef8eb5573356bc52ef9e37f38b2209"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/superspeedboost.json"
+hash = "a9c07fe0a32f03b078cdec8bb59a8bcdef439517b661e2dcd9ea29935f52e9f8"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/augment/ultimatearmor.json"
+hash = "1b3b0bcb99050bd1bdc9b92a61e7b60424e3cc207f5c62a42b35a11c1fba1898"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -1727,11 +1699,6 @@ metafile = true
 [[files]]
 file = "mods/citadel-1-21-1-port.pw.toml"
 hash = "3a0f7208a7863c154b7dbc6418c4686a7e5956444d6f9b05d9a33b0393cbafef"
-metafile = true
-
-[[files]]
-file = "mods/citadel-1.21.1-port.pw.toml"
-hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
 metafile = true
 
 [[files]]
@@ -1962,11 +1929,6 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
-metafile = true
-
-[[files]]
-file = "mods/lendercataclysm.pw.toml"
-hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
 metafile = true
 
 [[files]]
@@ -2251,4 +2213,4 @@ metafile = true
 
 [[files]]
 file = "packwizignore.txt"
-hash = "fe21b617dfa9379a6b58bf4c3567ba7d09551065820ab22dc8fd241d4b8c1f4a"
+hash = "91095010d2a5f94c7442b9b9d042f7236a42ae1b2d40a300969379c6533df0ff"

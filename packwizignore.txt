@@ -2,3 +2,11 @@
 *.zip
 *.md
 LICENSE*
+*.bak
+config/jei/world/
+config/spark/tmp/
+config/spark/tmp-client/
+config/sodium-fingerprint.json
+config/voicechat/username-cache.json
+config/voicechat/player-volumes.properties
+config/ars_nouveau/search_index/

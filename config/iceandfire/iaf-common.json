@@ -9,9 +9,9 @@
     "generate.skeletonChance": 0.0033333333333333335,
     "generate.denGoldAmount": 0.25,
     "generate.oreRatio": 0.022222222222222223,
-    "griefing": true,
+    "griefing": false,
     "softBlockGriefing": false,
-    "tamedGriefing": true,
+    "tamedGriefing": false,
     "flapNoiseDistance": 4,
     "fluteDistance": 8,
     "attackDamage": 17,
@@ -73,7 +73,7 @@
     "maxHealth": 150.0,
     "attackDamage": 15.0,
     "biteDamage": 40.0,
-    "griefing": true
+    "griefing": false
   },
   "siren": {
     "maxHealth": 50.0,
@@ -145,7 +145,7 @@
   },
   "seaSerpent": {
     "spawnChance": 0.004,
-    "griefing": true,
+    "griefing": false,
     "baseHealth": 20.0,
     "attackDamage": 4.0,
     "normalModifier": 1.0,
@@ -192,16 +192,16 @@
     "deathwormGauntletRayTargeting": false
   },
   "armors": {
-    "dragonSteelBaseDamage": 25.0,
+    "dragonSteelBaseDamage": 11.0,
     "dragonSteelBaseDurability": 8000,
-    "dragonsteelArmorToughness": 6.0,
-    "dragonsteelHelmetArmor": 7,
+    "dragonsteelArmorToughness": 3.5,
+    "dragonsteelHelmetArmor": 4,
     "dragonsteelHelmetDurability": 1760,
-    "dragonsteelChestplateArmor": 12,
+    "dragonsteelChestplateArmor": 9,
     "dragonsteelChestplateDurability": 2560,
-    "dragonsteelLeggingsArmor": 9,
+    "dragonsteelLeggingsArmor": 7,
     "dragonsteelLeggingsDurability": 2400,
-    "dragonsteelBootsArmor": 6,
+    "dragonsteelBootsArmor": 4,
     "dragonsteelBootsDurability": 2080,
     "dragonsteelArmorEnchantability": 30,
     "dragonsteelArmorKnockbackResistance": 0.1,
