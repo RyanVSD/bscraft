@@ -2065,21 +2065,6 @@ hash = "860d3b3e2c407980ece69e51896fb5e2e1ffcdb63b6956d440f331cf73777c83"
 metafile = true
 
 [[files]]
-file = "mods/silent-gear-jei.pw.toml"
-hash = "344da3865176a049680225983a6aa5604b67e113555ded1aaaeb8c254a82c4bc"
-metafile = true
-
-[[files]]
-file = "mods/silent-gear.pw.toml"
-hash = "29d0347d76fadc589382b3de543415437f0ded531f7daa0d544121911a9ee273"
-metafile = true
-
-[[files]]
-file = "mods/silent-lib.pw.toml"
-hash = "c69dcffbc7e5fd5a78a8292d696d589be53e9a6c3edbb8317d9fc441b54589f9"
-metafile = true
-
-[[files]]
 file = "mods/simple-tomb.pw.toml"
 hash = "d153139321c19e4bea1b8097aacc59a64648addeb3e4bc6b473ca2b3dff82cf1"
 metafile = true
