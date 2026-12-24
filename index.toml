@@ -9,7 +9,7 @@ file = "LICENSE"
 hash = "adb86b163fe02494de89856ee5be8321632b5c29f0b37b02e6dee09781725c42"
 
 [[files]]
-file = "config/alexcaves-general.toml"
+file = "config/alexscaves-general.toml"
 hash = "d795dd95cd849d79c775472aedea8757f972f0a62b2f3f067c2a48a8ba28bab3"
 
 [[files]]
@@ -465,11 +465,6 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
-metafile = true
-
-[[files]]
-file = "mods/lendercataclysm.pw.toml"
-hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
 metafile = true
 
 [[files]]
