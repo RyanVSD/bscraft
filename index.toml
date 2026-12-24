@@ -213,11 +213,6 @@ hash = "5f30c1c0363dd44c10db196a8d8a7f164ff06e06b0b80234a519d9e49b2a7f84"
 metafile = true
 
 [[files]]
-file = "mods/cataclysm-spellbooks.pw.toml"
-hash = "f9a374ce592b015a17933e43418539b215fa7c6caa706dfe6ca5495675821648"
-metafile = true
-
-[[files]]
 file = "mods/chunk-loaders.pw.toml"
 hash = "b3593656db80fead51d1bca7849765c19111be3459cb6bc47fe5560e836b2c38"
 metafile = true
@@ -225,11 +220,6 @@ metafile = true
 [[files]]
 file = "mods/chunky-pregenerator-forge.pw.toml"
 hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
-metafile = true
-
-[[files]]
-file = "mods/cinematic-cataclysm.pw.toml"
-hash = "5e4e022fe3c821ca19f30cb70300c5e08b62c689ddba7e7a9b696a4bdb5ceee4"
 metafile = true
 
 [[files]]
@@ -495,11 +485,6 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
-metafile = true
-
-[[files]]
-file = "mods/mowzies-cataclysm.pw.toml"
-hash = "310f7fe589921433192d7b19523bf3051547873e2954fe3d40352a567e2563af"
 metafile = true
 
 [[files]]
