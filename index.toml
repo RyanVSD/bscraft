@@ -41,6 +41,10 @@ file = "config/waystones-common.toml"
 hash = "547923ccd2f615c40ca4c1993757c4e4d04c364da1e5392f3f75ab17750bf569"
 
 [[files]]
+file = "kubejs/data/ars_nouveau/worldgen/placed_feature/placed_mixed_archwoods.json"
+hash = "459408f0844060a5261acdfbc7fab6ca8611b2d5e67dc652f91b294e70ece824"
+
+[[files]]
 file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
 hash = "9074a5c51d85dee05b25c898652e06b777147c6164ed65cd4d480b216a1a7422"
 
