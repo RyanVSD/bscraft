@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".github/workflows/release.yml"
-hash = "16d6618a17b33ea55d7d008b2708fc688ec432057ee4dced35504712d7b9e31b"
-
-[[files]]
-file = "LICENSE"
-hash = "adb86b163fe02494de89856ee5be8321632b5c29f0b37b02e6dee09781725c42"
-
-[[files]]
 file = "config/alexscaves-general.toml"
 hash = "58c347317e658676bcd459d4d67ffaf33281c2d39642104f4fdf0d60e05ae630"
 
@@ -780,7 +772,3 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "b0a76eb179a5e3d6beb8704f07e587d0c29ce1b1bf256d53a05be41adfdf87d5"
 metafile = true
-
-[[files]]
-file = "packwizignore.txt"
-hash = "91095010d2a5f94c7442b9b9d042f7236a42ae1b2d40a300969379c6533df0ff"
