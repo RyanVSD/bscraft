@@ -1,12 +1,12 @@
 name = "bscraft"
 author = "rdos_"
-version = "0.5.3"
+version = "1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0908b89dc5ebfb09d098b7db8318f49c477cd312f429317a716825e022a699c0"
+hash = "b3dd9c2aee9d61c7e161fa07ccd4cefaf3c06e9c20cb7afe5220283a449303b1"
 
 [versions]
 minecraft = "1.21.1"
