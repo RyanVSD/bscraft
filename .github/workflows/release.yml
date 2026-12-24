@@ -2,7 +2,7 @@
 name: Build CF Zip
 on:
   push:
-    branches: [main]
+    branches: [v1]
     paths-ignore:
       - ".github/**"
       - "**.md"
