@@ -26,7 +26,7 @@ hash = "01c9a8a05350cea935c5c7d3d0a60b525fae34d54e50be6360eb82c99773b0bb"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "97353570d761af58701d96b1cfdbb49a2d864da5379db66a8d70855a97347aa0"
+hash = "ef6eb43572f1a386114001b50c36983248eae0e8be10dcd028d663beba1abfb2"
 
 [[files]]
 file = "config/oritech-common.toml"
