@@ -1,6 +1,6 @@
 {
   "dragon": {
-    "maxHealth": 500.0,
+    "maxHealth": 600.0,
     "eggBornTime": 7200,
     "maxPathingNodes": 5000,
     "villagersFear": true,
