@@ -10,11 +10,15 @@ hash = "adb86b163fe02494de89856ee5be8321632b5c29f0b37b02e6dee09781725c42"
 
 [[files]]
 file = "config/alexscaves-general.toml"
-hash = "d795dd95cd849d79c775472aedea8757f972f0a62b2f3f067c2a48a8ba28bab3"
+hash = "58c347317e658676bcd459d4d67ffaf33281c2d39642104f4fdf0d60e05ae630"
 
 [[files]]
 file = "config/alexsmobs-common.toml"
 hash = "05046c3036af3e385c2906bb5577466f833e04ceb383550351138c9e33865e8d"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "87bd704075bbf90c4754d741188e37b9ccc1a41677ea4165c66aaef199a0c7ee"
 
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
@@ -37,6 +41,14 @@ file = "config/waystones-common.toml"
 hash = "547923ccd2f615c40ca4c1993757c4e4d04c364da1e5392f3f75ab17750bf569"
 
 [[files]]
+file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
+hash = "9074a5c51d85dee05b25c898652e06b777147c6164ed65cd4d480b216a1a7422"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/uranium.json"
+hash = "374192b2dceeee3865add98eb3a1d02bf2c5f3c19c63bd2b3ca3bed6a5a6b4bc"
+
+[[files]]
 file = "kubejs/data/neovitae/neovitae/sentient_upgrades/arrow_protect.json"
 hash = "0580eb436c035d5ee445f5e9dc6e3281660ae740583b15f8a20a331fbcf2501e"
 
@@ -55,6 +67,10 @@ hash = "b760a81aa96485dcca25ca76cf3effd6a9b079f79ab8309656dcd8e29592e934"
 [[files]]
 file = "kubejs/data/neovitae/neovitae/sentient_upgrades/speed.json"
 hash = "d2b99bb9e0334a52d23e2a83b8dfb50671d12c336230a854e71e3d1bd15ce8a8"
+
+[[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/uranium_patch.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 
 [[files]]
 file = "kubejs/data/oritech/recipe/augment/armor.json"
@@ -107,6 +123,10 @@ hash = "a9c07fe0a32f03b078cdec8bb59a8bcdef439517b661e2dcd9ea29935f52e9f8"
 [[files]]
 file = "kubejs/data/oritech/recipe/augment/ultimatearmor.json"
 hash = "18186911135bff2ba7e12501ddd4df60acb20e47c7721843bbd6aa5b7ac612f1"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
+hash = "4f395fca03ecedf365b5bd8e3a91d33080d775ffba195c124688e6ab00cc063a"
 
 [[files]]
 file = "kubejs/server_scripts/wheat_thatch_override.js"
