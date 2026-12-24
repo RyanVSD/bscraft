@@ -1,13 +1,13 @@
 name = "Sophisticated Storage in Motion"
-filename = "sophisticatedstorageinmotion-1.21.1-0.10.39.401.jar"
+filename = "sophisticatedstorageinmotion-1.21.1-0.10.40.413.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9ab5fb3dcdda1b44530360c904e0c3425b5e6308"
+hash = "6094a07cd6159bc421db479de679db6a7222ebf2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9895557
+file-id = 10196808
 project-id = 1166930
