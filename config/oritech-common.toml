@@ -510,7 +510,7 @@
 	#Additional hyper enchanting cost multiplier
 	# Default: 2
 	# Range: > 0
-	catalystHyperMultiplier = 2
+	catalystHyperMultiplier = 4
 	#Exponential factor for hyper enchanting cost. Increase carefully, makes higher levels MUCH more expensive.
 	# Default: 1.15
 	# Range: 0.0 ~ 100.0
