@@ -767,3 +767,7 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "b0a76eb179a5e3d6beb8704f07e587d0c29ce1b1bf256d53a05be41adfdf87d5"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "08ed27829b502c50f4f7bb390177ffc6bd54a5036741d6b2d5575e6f9779e6d1"
