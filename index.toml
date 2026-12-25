@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves-general.toml"
-hash = "9fdf0a3c359b30c5f998d71ea7a7d5cb5e2d1bed47c8f7d6fc833c80991f0cd9"
+hash = "b8867b97808731e8dd2eb2933179fdc363ab3d5f5c3185f479e08a0831751f4f"
 
 [[files]]
 file = "config/alexsmobs-common.toml"
