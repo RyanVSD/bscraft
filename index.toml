@@ -389,11 +389,6 @@ hash = "fa2d61b9c6b4446bbad9767e20bbd43c8c1e25bf0f7ecc9a237bf995456d02f5"
 metafile = true
 
 [[files]]
-file = "mods/gtbcs-geomancy-plus.pw.toml"
-hash = "2f5fbbb76c1c2d7f1ea2eba3537775b4c355f2d109e0d7bac7b3dc1df9875626"
-metafile = true
-
-[[files]]
 file = "mods/gtbcs-spelllib.pw.toml"
 hash = "20294f7b87afec63461a84245c19cbe32cfda0dee56fd3b361d965b78c2c0de7"
 metafile = true
