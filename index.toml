@@ -772,3 +772,7 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "b0a76eb179a5e3d6beb8704f07e587d0c29ce1b1bf256d53a05be41adfdf87d5"
 metafile = true
+
+[[files]]
+file = "packwizignore.txt"
+hash = "91095010d2a5f94c7442b9b9d042f7236a42ae1b2d40a300969379c6533df0ff"
