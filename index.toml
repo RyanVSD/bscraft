@@ -114,11 +114,27 @@ hash = "459408f0844060a5261acdfbc7fab6ca8611b2d5e67dc652f91b294e70ece824"
 
 [[files]]
 file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "9074a5c51d85dee05b25c898652e06b777147c6164ed65cd4d480b216a1a7422"
+hash = "98b6742780038808546b9c63b20807943cc63d03c38ffada4c66eb588d05509e"
 
 [[files]]
 file = "kubejs/data/c/tags/item/raw_materials/uranium.json"
 hash = "374192b2dceeee3865add98eb3a1d02bf2c5f3c19c63bd2b3ca3bed6a5a6b4bc"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/blocks/deepslate_silver_ore.json"
+hash = "b3b4fa16c27bfc310f903701d3b3b37dad82532cdece7ec53b717cb75620c5e8"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/blocks/silver_ore.json"
+hash = "413c114fc1fa8a7adb8d1badcf30949a0448d001b294d7f70a6e7418e3ebdb94"
+
+[[files]]
+file = "kubejs/data/iceandfire/neoforge/biome_modifier/silver_ore.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/iceandfire/tags/block/dragon_cave_uncommon_ores.json"
+hash = "5781ba5cb3e22917a38c968aaf714429f8a856eb848494d4a7659d2df25f6b0b"
 
 [[files]]
 file = "kubejs/data/neovitae/neovitae/sentient_upgrades/arrow_protect.json"
@@ -199,6 +215,14 @@ hash = "18186911135bff2ba7e12501ddd4df60acb20e47c7721843bbd6aa5b7ac612f1"
 [[files]]
 file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
 hash = "4f395fca03ecedf365b5bd8e3a91d33080d775ffba195c124688e6ab00cc063a"
+
+[[files]]
+file = "kubejs/server_scripts/remove_glitched_hives.js"
+hash = "fc2550d4323784c93b9039eba8a6f0ad9f1cdd1b93baae3c14a9be012712d183"
+
+[[files]]
+file = "kubejs/server_scripts/silver_unify.js"
+hash = "08cdb97fcb7ffa8265610c60ee75ac1712cebd48c2f8ac774cac577d574a66c6"
 
 [[files]]
 file = "kubejs/server_scripts/wheat_thatch_override.js"
