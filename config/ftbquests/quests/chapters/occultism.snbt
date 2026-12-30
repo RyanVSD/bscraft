@@ -1,0 +1,204 @@
+{
+	autofocus_id: "2070237507A89295"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultism"
+	group: "6FA16E0457753DB1"
+	id: "11DBB1634DBF97AB"
+	images: [{
+		height: 3.3333333333333335d
+		id: "3BEBD6562953A595"
+		image: "occultism:block/spirit_fire_1"
+		rotation: 0.0d
+		width: 3.3333333333333335d
+		x: -1.0d
+		y: -4.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2070237507A89295"
+			tasks: [{
+				id: "4645B9FD9C4B4CD0"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"180C1550053F716A"
+				"26D909DCD97FF8C6"
+			]
+			id: "567EE7CD6FEE6E52"
+			tasks: [{
+				id: "03A650B7EB10BEBC"
+				item: { count: 1, id: "occultism:chalk_white" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["05F11D94A07FBC36"]
+			id: "26D909DCD97FF8C6"
+			tasks: [{
+				id: "7D3021DE12F0C49E"
+				item: { count: 1, id: "occultism:otherworld_log" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["05F11D94A07FBC36"]
+			id: "180C1550053F716A"
+			tasks: [{
+				id: "5E6F7FEF58D6BA33"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:otherrock)item(occultism:otherstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["180C1550053F716A"]
+			id: "00AFA11E05B4FB58"
+			tasks: [
+				{
+					id: "1AF7DDC11C665B97"
+					item: { components: { "ftbfiltersystem:filter": "or(item(occultism:dark_sacrificial_bowl)item(occultism:sacrificial_bowl))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "570FEE68D72D2DF7"
+					item: { components: { "ftbfiltersystem:filter": "or(item(occultism:golden_sacrificial_bowl)item(occultism:dark_golden_sacrificial_bowl))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2070237507A89295"]
+			id: "05F11D94A07FBC36"
+			tasks: [{
+				id: "006D2122C636F8C7"
+				item: { count: 1, id: "occultism:datura" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["05F11D94A07FBC36"]
+			id: "7291E86DE6D59001"
+			tasks: [{
+				id: "0AD68174F8DEA660"
+				item: { components: { "occultism:spirit_name": "Mrokkylvyrne" }, count: 1, id: "occultism:book_of_binding_bound_foliot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "06EE1681E7AF4257"
+			tasks: [
+				{
+					id: "5D4B730B669921EC"
+					item: { count: 1, id: "occultism:butcher_knife" }
+					type: "item"
+				}
+				{
+					id: "2A5B8848CFDB5D1F"
+					item: { count: 1, id: "occultism:large_candle" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			id: "5FD24539D25B73F1"
+			tasks: [{
+				id: "5DED8EBF9E532411"
+				item: { count: 1, id: "occultism:brush" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5FD24539D25B73F1"
+				"06EE1681E7AF4257"
+				"7291E86DE6D59001"
+				"00AFA11E05B4FB58"
+				"567EE7CD6FEE6E52"
+			]
+			id: "476D8C6B7DA5C076"
+			tasks: [{
+				id: "4A77F893D7C6E597"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["476D8C6B7DA5C076"]
+			id: "59C64B6088B25029"
+			tasks: [{
+				id: "563B82F7DBFB66D5"
+				item: { count: 1, id: "occultism:otherworld_sapling" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["476D8C6B7DA5C076"]
+			id: "08AD55F881CD48B8"
+			tasks: [{
+				id: "0D42FAB69BD15277"
+				item: { count: 1, id: "occultism:otherworld_goggles" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["476D8C6B7DA5C076"]
+			id: "328ABACEA5D5EA75"
+			tasks: [{
+				id: "497C5D38603457F0"
+				item: { count: 1, id: "occultism:iesnium_butcher_knife" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["476D8C6B7DA5C076"]
+			id: "12ED9B1545476D9D"
+			tasks: [{
+				id: "06CD33D55305D457"
+				item: { count: 1, id: "occultism:soul_gem" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["476D8C6B7DA5C076"]
+			id: "4252DF3081FC5EF9"
+			tasks: [{
+				id: "4B7D56D935FB1640"
+				item: { count: 1, id: "occultism:ritual_satchel_t1" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

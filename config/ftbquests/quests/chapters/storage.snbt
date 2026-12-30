@@ -1,0 +1,213 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: "6FA16E0457753DB1"
+	icon: {
+		components: {
+			"sophisticatedcore:number_of_inventory_slots": 27
+			"sophisticatedcore:number_of_upgrade_slots": 1
+		}
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "55D4678AB74F3B98"
+	images: [{
+		height: 3.909090909090909d
+		id: "6C967F8B0D78DE9B"
+		image: "aces_spell_utils:item/example_loot_bag"
+		rotation: 0.0d
+		width: 3.909090909090909d
+		x: 1.0d
+		y: -5.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "72AFD54E37524449"
+			tasks: [{
+				id: "79608B6BBFBCCC60"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 27, "sophisticatedcore:number_of_upgrade_slots": 1 }, count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72AFD54E37524449"]
+			id: "3A0FCE7EC949EF43"
+			tasks: [{
+				id: "25397109F0C20C44"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 54, "sophisticatedcore:number_of_upgrade_slots": 2 }, count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A0FCE7EC949EF43"]
+			id: "64EDFB0D1672A3ED"
+			tasks: [{
+				id: "269E3A192CAF0538"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 81, "sophisticatedcore:number_of_upgrade_slots": 3 }, count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72AFD54E37524449"]
+			id: "31DE5C49F8710054"
+			tasks: [{
+				id: "74E7D5A327FD880B"
+				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "7B0ED8379A3B1C9E"
+			tasks: [{
+				id: "7DBCA2503798A085"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "6447D7D6F7B92773"
+			tasks: [{
+				id: "76DDFD32315C83B7"
+				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "6B178CCC259E0A70"
+			tasks: [{
+				id: "6C4394A2C5B21775"
+				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "6272F091C2385314"
+			tasks: [{
+				id: "6764120573579069"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "119D65FA146EE111"
+			tasks: [{
+				id: "45DFDA1AF8D5D169"
+				item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "498C2F2CE007CEF8"
+			tasks: [{
+				id: "0BE533ECF3AAE3A8"
+				item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31DE5C49F8710054"]
+			id: "006C7A828A5DF731"
+			tasks: [{
+				id: "794EDBE19C57FCD3"
+				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6272F091C2385314"]
+			id: "27B8A3CA67EA74CC"
+			tasks: [{
+				id: "7B15D590D89EA147"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["27B8A3CA67EA74CC"]
+			id: "2710F519F8711139"
+			tasks: [{
+				id: "2D5B0410608F542E"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2710F519F8711139"]
+			id: "109E55051E4B6106"
+			tasks: [{
+				id: "3BA6A98F2DD5F5FB"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["109E55051E4B6106"]
+			id: "12982BA9CBE82A2A"
+			tasks: [{
+				id: "1964C88488BFCB16"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["64EDFB0D1672A3ED"]
+			id: "08F240110DC3FEF3"
+			tasks: [{
+				id: "71D2902154E5B812"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 108, "sophisticatedcore:number_of_upgrade_slots": 5 }, count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08F240110DC3FEF3"]
+			id: "2EA674616CD8D541"
+			tasks: [{
+				id: "598431D7CC4E0E28"
+				item: { components: { "sophisticatedcore:number_of_inventory_slots": 120, "sophisticatedcore:number_of_upgrade_slots": 7 }, count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+	]
+}

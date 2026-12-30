@@ -1,0 +1,19 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "coming_soon"
+	group: "5A451015238AF7B4"
+	id: "2EA5D74F88732E75"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "525ACC09955148B5"
+		tasks: [{
+			id: "41024A15EF63044E"
+			type: "checkmark"
+		}]
+		x: 1.0d
+		y: 0.0d
+	}]
+}

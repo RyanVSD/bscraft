@@ -1,0 +1,42 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_intros"
+	group: "74B1BA594F92A277"
+	id: "5791C2B505EA90D5"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "753C893DB2DE38A2"
+			tasks: [{
+				id: "1EBBAA927D21ED63"
+				item: { count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			id: "1A3EDD6D37425776"
+			tasks: [{
+				id: "3F17773930FBD68B"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			id: "30BBBECFEC8246AF"
+			tasks: [{
+				id: "723BADA6D803D68A"
+				item: { components: { "modonomicon:book_id": "neovitae:guide" }, count: 1, id: "neovitae:guide_book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+}

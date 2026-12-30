@@ -1,0 +1,323 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "neo_vitae"
+	group: "6F1436ACE771B85F"
+	id: "6AC26E9727C78A26"
+	images: [{
+		height: 3.25d
+		id: "4D8B715897681F63"
+		image: "neovitae:item/blood_pearl"
+		rotation: 0.0d
+		width: 3.25d
+		x: 1.0d
+		y: 2.5d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "39DE53B1BDE21EB7"
+			tasks: [{
+				id: "2B57EF927329C498"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39DE53B1BDE21EB7"]
+			id: "26EF5E76592D6EED"
+			tasks: [{
+				id: "7469F3A16EDCE7E5"
+				item: { count: 1, id: "neovitae:ara_vitae" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26EF5E76592D6EED"]
+			id: "22104799F7D6BDCD"
+			tasks: [{
+				id: "30F5D5DA484AF37D"
+				item: { count: 1, id: "neovitae:blood_orb_weak" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26EF5E76592D6EED"]
+			id: "3A9BDADF8EE41BB6"
+			tasks: [{
+				id: "2752070F86F51998"
+				item: { count: 1, id: "neovitae:tabula_rasa" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3A9BDADF8EE41BB6"]
+			id: "5B94E681D9D2D952"
+			tasks: [{
+				id: "264238CB07304C6C"
+				item: { count: 1, id: "neovitae:tabula_vitae" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22104799F7D6BDCD"]
+			id: "020C43BD083C49C6"
+			tasks: [{
+				count: 8L
+				id: "35ECE18B5CEE02C3"
+				item: { count: 1, id: "neovitae:rune_blank" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A9BDADF8EE41BB6"]
+			id: "16349FAC5EA2F8B5"
+			tasks: [{
+				id: "2D2992CB7C54140E"
+				item: { count: 1, id: "neovitae:hellfire_forge" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["020C43BD083C49C6"]
+			id: "12B1A27E2F5AC64F"
+			tasks: [{
+				id: "181F6CD6E2852077"
+				item: { count: 1, id: "neovitae:blood_orb_apprentice" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12B1A27E2F5AC64F"
+				"5B94E681D9D2D952"
+			]
+			id: "3FF358126AC608C1"
+			tasks: [{
+				id: "42F558059BDCFF7F"
+				item: { count: 1, id: "neovitae:arcane_scribe_tool" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16349FAC5EA2F8B5"]
+			id: "580BD33E35EF847B"
+			tasks: [{
+				id: "65CF45899DC4A2FF"
+				item: { count: 1, id: "neovitae:sentient_sword" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["09CDEE1D65FF3D13"]
+			id: "64374F86E3917EAB"
+			tasks: [{
+				id: "405FEAE9DDC84ECF"
+				item: { count: 1, id: "neovitae:blood_stained_glass" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["26EF5E76592D6EED"]
+			id: "09CDEE1D65FF3D13"
+			tasks: [{
+				id: "319A3EED6D9E39A0"
+				item: { count: 1, id: "neovitae:sands_of_vitae" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"12B1A27E2F5AC64F"
+				"64374F86E3917EAB"
+			]
+			id: "47EF1DFF15BEDCFF"
+			tasks: [{
+				id: "1782A0AA9A4CB783"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47EF1DFF15BEDCFF"]
+			id: "2CCF431A42EF3E2E"
+			tasks: [{
+				id: "71C85F6790CE9765"
+				item: { count: 1, id: "neovitae:blood_orb_magician" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["47EF1DFF15BEDCFF"]
+			id: "642C68189DA6A822"
+			tasks: [{
+				id: "35302A40393FE0EC"
+				item: { count: 1, id: "neovitae:tabula_animata" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47EF1DFF15BEDCFF"]
+			id: "337C54809DC9C201"
+			tasks: [{
+				id: "4616BCACCF8A4FAD"
+				item: { count: 1, id: "neovitae:activation_crystal_weak" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47EF1DFF15BEDCFF"]
+			id: "73EA759A618C24B4"
+			tasks: [{
+				id: "1F3D5C13794F0122"
+				item: { count: 1, id: "neovitae:ritual_diviner" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"642C68189DA6A822"
+				"2CCF431A42EF3E2E"
+			]
+			id: "17A4D3C199956666"
+			tasks: [{
+				id: "32713F160AED7F73"
+				item: { count: 1, id: "neovitae:master_ritual_stone" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"337C54809DC9C201"
+				"17A4D3C199956666"
+				"73EA759A618C24B4"
+			]
+			id: "0BD5F9C8BE5F5CA8"
+			tasks: [{
+				dimension: "neovitae:dungeon"
+				icon: {
+					id: "neovitae:simple_key"
+				}
+				id: "3C4FDFB5D56C3287"
+				type: "dimension"
+			}]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BD5F9C8BE5F5CA8"]
+			id: "19D51E3B48643FEC"
+			tasks: [{
+				id: "2D82E918BBB22176"
+				item: { count: 1, id: "neovitae:bloodstone_brick" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19D51E3B48643FEC"]
+			id: "05A970D4990DEED4"
+			tasks: [{
+				id: "22903EFC927A93B3"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["03C4B09501D852C1"]
+			id: "65CB28DC526C67FC"
+			tasks: [{
+				id: "7DDD690AC605C640"
+				item: { count: 1, id: "neovitae:reagent_binding" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["05A970D4990DEED4"]
+			id: "03C4B09501D852C1"
+			tasks: [{
+				id: "6DB2DBAD9C4A3261"
+				item: { count: 1, id: "neovitae:blood_orb_master" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"580BD33E35EF847B"
+				"3FF358126AC608C1"
+				"65CB28DC526C67FC"
+			]
+			id: "193CE2368F568C4F"
+			tasks: [
+				{
+					id: "2F06D30C1A3404F1"
+					item: { count: 1, id: "neovitae:sentient_helmet" }
+					type: "item"
+				}
+				{
+					id: "2397D864CA913A77"
+					item: { count: 1, id: "neovitae:sentient_leggings" }
+					type: "item"
+				}
+				{
+					id: "322E466CAA3C9D54"
+					item: { components: { "neovitae:max_upgrade_points": 100, "neovitae:upgrades": { "neovitae:exp/aquatic_agility": 1.0f, "neovitae:exp/arrow_protect": 1.0f, "neovitae:exp/digging": 1.0f, "neovitae:exp/experienced": 1.0f, "neovitae:exp/fall_protect": 1.0f, "neovitae:exp/fire_resist": 1.0f, "neovitae:exp/gills": 1.0f, "neovitae:exp/health": 1.0f, "neovitae:exp/jump": 1.0f, "neovitae:exp/knockback_resist": 1.0f, "neovitae:exp/lava_strider": 1.0f, "neovitae:exp/melee_damage": 1.0f, "neovitae:exp/physical_protect": 1.0f, "neovitae:exp/poison_resist": 1.0f, "neovitae:exp/repair": 1.0f, "neovitae:exp/self_sacrifice": 1.0f, "neovitae:exp/speed": 1.0f, "neovitae:exp/sprint_attack": 1.0f } }, count: 1, id: "neovitae:sentient_plate" }
+					type: "item"
+				}
+				{
+					id: "7200DEE09F102735"
+					item: { count: 1, id: "neovitae:sentient_boots" }
+					type: "item"
+				}
+				{
+					id: "5D5261A6761A3712"
+					item: { count: 1, id: "neovitae:training_bracelet" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+	]
+}

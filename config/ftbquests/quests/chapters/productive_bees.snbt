@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "productive_bees"
+	group: "6FA16E0457753DB1"
+	id: "01E11A024D91E3DB"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "17FF9E33ECAC0006"
+			tasks: [{
+				id: "2D138602177B46F8"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(productivebees:advanced_beehives)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			id: "7586524C19B82AEB"
+			tasks: [{
+				id: "58DF3544F3E7E98F"
+				item: { count: 1, id: "productivebees:feeder" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			id: "32EC485BB57876BE"
+			tasks: [{
+				id: "33B2DA1D880FE4AC"
+				item: { count: 1, id: "productivebees:bee_cage" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			id: "19DAF11C0EE08D05"
+			tasks: [{
+				id: "10825B3000BA25FB"
+				item: { count: 1, id: "productivebees:incubator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"32EC485BB57876BE"
+				"17FF9E33ECAC0006"
+				"10023E9E8736D803"
+				"7586524C19B82AEB"
+			]
+			id: "74452EFD126326E8"
+			tasks: [{
+				id: "7B365F3F85C69F6D"
+				item: { count: 1, id: "productivebees:centrifuge" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			id: "15C664E62312962E"
+			tasks: [{
+				id: "1AFDDD1818E505DD"
+				item: { count: 1, id: "productivebees:breeding_chamber" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3A74E1EE0E2EBA03"]
+			id: "4F38FACD99C7CD33"
+			tasks: [{
+				id: "3A0C62C11742BF52"
+				item: { count: 1, id: "productivebees:gene_indexer" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "3A74E1EE0E2EBA03"
+			tasks: [{
+				id: "13F24016D68876E9"
+				item: { count: 1, id: "productivebees:bottler" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "10023E9E8736D803"
+			tasks: [{
+				id: "576F70367157F3FD"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(productivebees:expansion_boxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["74452EFD126326E8"]
+			id: "79FB96CA5EE74A3D"
+			tasks: [{
+				id: "0C0B363719C09D50"
+				item: { count: 1, id: "productivebees:powered_centrifuge" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["79FB96CA5EE74A3D"]
+			id: "592744A3F81700CD"
+			tasks: [{
+				id: "5DBEA312475CC5E0"
+				item: { count: 1, id: "productivebees:heated_centrifuge" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F38FACD99C7CD33"]
+			id: "5D242A674CC2C48A"
+			tasks: [
+				{
+					id: "38858C44FAE76C82"
+					item: { components: { "productivebees:gene_group": { attribute: "productivity", purity: 100, value: "productivity.very_high" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "3CE890E46663E03F"
+					item: { components: { "productivebees:gene_group": { attribute: "weather_tolerance", purity: 100, value: "weather_tolerance.any" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "499B2AE04A4C9F4C"
+					item: { components: { "productivebees:gene_group": { attribute: "behavior", purity: 100, value: "behavior.metaturnal" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "6C2EEC4AEFCA2E4D"
+					item: { components: { "productivebees:gene_group": { attribute: "endurance", purity: 100, value: "endurance.strong" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "43325CB871730DCB"
+					item: { components: { "productivebees:gene_group": { attribute: "temper", purity: 100, value: "temper.passive" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"32EC485BB57876BE"
+				"15C664E62312962E"
+			]
+			id: "18EC4377984AF0F4"
+			tasks: [{
+				icon: {
+					id: "minecraft:coal"
+				}
+				id: "5641C8A1570514A6"
+				item: { components: { "minecraft:custom_data": { Age: 0, AngerTime: 0, ArmorItems: [ { }, { }, { }, { } ], ForcedAge: 0, HandItems: [ { }, { } ], HasConverted: 0b, HasNectar: 0b, HasStung: 0b, Health: 10.0f, Invulnerable: 0b, MaxHealth: 10.0f, NeoForgeData: { }, PersistenceRequired: 0b, bee_type: "hive", breathCollectionCooldown: 600, entity: "productivebees:configurable_bee", isProductiveBee: 1b, mod: "FMLModContainer", name: "Coal Bee", "neoforge:attachments": { "iceandfire:chain_data": { chainedTo: [ ] }, "iceandfire:misc_data": { loveTicks: 0, lungeTicks: 0, targetedByScepters: [ ] }, "mowziesmobs:ability_data": { }, "mowziesmobs:frozen_data": { freezeDecayDelay: 0, freezeProgress: 0.0f, frozen: 0b, frozenPitch: 0.0f, frozenRenderYawOffset: 0.0f, frozenSwingProgress: 0.0f, frozenWalkAnimPosition: 0.0f, frozenWalkAnimSpeed: 0.0f, frozenYaw: 0.0f, frozenYawHead: 0.0f, prevFrozen: 0b, prevHasAI: 1b }, "mowziesmobs:living_data": { }, "productivebees:attributes_handler": { bee_behavior: "behavior.diurnal", bee_endurance: "endurance.normal", bee_productivity: "productivity.high", bee_temper: "temper.normal", bee_weather_tolerance: "weather_tolerance.none" } }, "neoforge:spawn_type": "SPAWN_EGG", type: "productivebees:coal" } }, count: 1, id: "productivebees:bee_cage" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"32EC485BB57876BE"
+				"15C664E62312962E"
+			]
+			id: "11B5BC1EBB34A508"
+			tasks: [{
+				icon: {
+					id: "minecraft:iron_ingot"
+				}
+				id: "2B152DE92A895137"
+				item: { components: { "minecraft:custom_data": { Age: 0, AngerTime: 0, ArmorItems: [ { }, { }, { }, { } ], ForcedAge: 0, HandItems: [ { }, { } ], HasConverted: 0b, HasNectar: 0b, HasStung: 0b, Health: 10.0f, Invulnerable: 0b, MaxHealth: 10.0f, NeoForgeData: { }, PersistenceRequired: 0b, bee_type: "hive", breathCollectionCooldown: 600, entity: "productivebees:configurable_bee", isProductiveBee: 1b, mod: "FMLModContainer", name: "Iron Bee", "neoforge:attachments": { "iceandfire:chain_data": { chainedTo: [ ] }, "iceandfire:misc_data": { loveTicks: 0, lungeTicks: 0, targetedByScepters: [ ] }, "mowziesmobs:ability_data": { }, "mowziesmobs:frozen_data": { freezeDecayDelay: 0, freezeProgress: 0.0f, frozen: 0b, frozenPitch: 0.0f, frozenRenderYawOffset: 0.0f, frozenSwingProgress: 0.0f, frozenWalkAnimPosition: 0.0f, frozenWalkAnimSpeed: 0.0f, frozenYaw: 0.0f, frozenYawHead: 0.0f, prevFrozen: 0b, prevHasAI: 1b }, "mowziesmobs:living_data": { }, "productivebees:attributes_handler": { bee_behavior: "behavior.diurnal", bee_endurance: "endurance.weak", bee_productivity: "productivity.high", bee_temper: "temper.normal", bee_weather_tolerance: "weather_tolerance.none" } }, "neoforge:spawn_type": "SPAWN_EGG", type: "productivebees:iron" } }, count: 1, id: "productivebees:bee_cage" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["32EC485BB57876BE"]
+			id: "0C89A0A6BF442B62"
+			tasks: [{
+				id: "50DF567DE3F36E23"
+				item: { count: 1, id: "productivebees:sturdy_bee_cage" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5D242A674CC2C48A"
+				"74452EFD126326E8"
+				"18EC4377984AF0F4"
+				"11B5BC1EBB34A508"
+			]
+			id: "6CC257192FB7B815"
+			tasks: [{
+				id: "058911FDB7C16F03"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+	]
+}

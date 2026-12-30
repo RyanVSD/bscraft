@@ -1,0 +1,19 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stage_1"
+	group: "7A738672FF8CE1C2"
+	id: "05661331DC09FE19"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "765E6763E9CCAF10"
+		tasks: [{
+			id: "62ACE9ABE5819BEB"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

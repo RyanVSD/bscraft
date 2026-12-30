@@ -1,0 +1,97 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "irons_gems_and_jewelry"
+	group: "6F1436ACE771B85F"
+	icon: {
+		id: "irons_jewelry:jewelcrafting_guide"
+	}
+	id: "1AB04C932C7445F9"
+	images: [
+		{
+			height: 1.0d
+			id: "21E3425D5255C8EE"
+			image: "irons_spellbooks:item/cooldown_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "57E71D0317D6F4EE"
+			image: "irons_spellbooks:item/silver_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "527CD06A72AC7100"
+			image: "irons_jewelry:item/base/amulet_of_protection"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "0123DAD424BB51C5"
+			image: "irons_spellbooks:item/concentration_amulet"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "712CC7B253D1CFBC"
+			image: "irons_jewelry:item/base/cool_gem"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "47D859C283BC3FF0"
+			image: "irons_jewelry:item/base/skull_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "304BB3E347978368"
+			tasks: [
+				{
+					id: "675DBF97BDA54F97"
+					item: { count: 1, id: "irons_jewelry:jewelcrafting_guide" }
+					type: "item"
+				}
+				{
+					id: "710376F048B5A420"
+					item: { count: 1, id: "irons_jewelry:jewelcrafting_station" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			id: "5A4C7C7100F31EFE"
+			tasks: [{
+				id: "085FBEC733FF4139"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:amulet_of_protection" }, count: 1, id: "irons_jewelry:recipe" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+	]
+}
