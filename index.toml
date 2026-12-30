@@ -26,7 +26,7 @@ hash = "f6daf8b9010545e42f5b4c6830fc598d9732c8a0a95cfd2e6beae6ba07f0248a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bscraft.snbt"
-hash = "25af24e1bb5bff142025393a389b67dd61ecbfbd46eef805936b08b51e0fe5d7"
+hash = "43676e5489c8ab0d16865a78b2ca3feab2bd2fc33d5f86af74f5147456296693"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coming_soon.snbt"
@@ -42,19 +42,19 @@ hash = "e1353e3293b3a97216a2e45c89c8781d3bc9a6ddc0aed44bab84c87f4592adca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_intros.snbt"
-hash = "0d97701a9b0f177d43228647dda82e0fb6fb6a494b952b5111204036f449caec"
+hash = "4910d178de9e7d941f2d8c48a6e269308e5de9e0da50782a9fff2fbfc1128903"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/neo_vitae.snbt"
-hash = "1c1c935a1e84d7862c5410d3093bc1960c73bcdc2d6b7c8cc2efeae4bf43ead5"
+hash = "50a6d8e6a78abef984c88d4a5a3a38a1a267a33d7e4b1aef3bbb5548c202067d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "3094c15490ca5faca2ade0c28779e765b98664af97af31dae386e0b53f702d7d"
+hash = "43c8dada8674ee7d9471b532abe5c3d8c938628c5493a2b671a0b77e63406329"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_bees.snbt"
-hash = "867ae2809a972139338157e8a03a31e380302e1f445b07bd77a52a1b17a3b2fb"
+hash = "67157691263a5b17cae88bf3a8e4cd37dc840ffcfd1285ec72a6e4341b7bf0b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage_1.snbt"
@@ -114,11 +114,27 @@ hash = "459408f0844060a5261acdfbc7fab6ca8611b2d5e67dc652f91b294e70ece824"
 
 [[files]]
 file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "9074a5c51d85dee05b25c898652e06b777147c6164ed65cd4d480b216a1a7422"
+hash = "98b6742780038808546b9c63b20807943cc63d03c38ffada4c66eb588d05509e"
 
 [[files]]
 file = "kubejs/data/c/tags/item/raw_materials/uranium.json"
 hash = "374192b2dceeee3865add98eb3a1d02bf2c5f3c19c63bd2b3ca3bed6a5a6b4bc"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/blocks/deepslate_silver_ore.json"
+hash = "b3b4fa16c27bfc310f903701d3b3b37dad82532cdece7ec53b717cb75620c5e8"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/blocks/silver_ore.json"
+hash = "413c114fc1fa8a7adb8d1badcf30949a0448d001b294d7f70a6e7418e3ebdb94"
+
+[[files]]
+file = "kubejs/data/iceandfire/neoforge/biome_modifier/silver_ore.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/iceandfire/tags/block/dragon_cave_uncommon_ores.json"
+hash = "5781ba5cb3e22917a38c968aaf714429f8a856eb848494d4a7659d2df25f6b0b"
 
 [[files]]
 file = "kubejs/data/neovitae/neovitae/sentient_upgrades/arrow_protect.json"
@@ -199,6 +215,14 @@ hash = "18186911135bff2ba7e12501ddd4df60acb20e47c7721843bbd6aa5b7ac612f1"
 [[files]]
 file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
 hash = "4f395fca03ecedf365b5bd8e3a91d33080d775ffba195c124688e6ab00cc063a"
+
+[[files]]
+file = "kubejs/server_scripts/remove_glitched_hives.js"
+hash = "96b6c001ee7c64667505273ebb28060d936756a8391b388db06e6a12e6b774ec"
+
+[[files]]
+file = "kubejs/server_scripts/silver_unify.js"
+hash = "08cdb97fcb7ffa8265610c60ee75ac1712cebd48c2f8ac774cac577d574a66c6"
 
 [[files]]
 file = "kubejs/server_scripts/wheat_thatch_override.js"
