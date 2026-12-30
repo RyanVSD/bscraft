@@ -218,7 +218,7 @@ hash = "4f395fca03ecedf365b5bd8e3a91d33080d775ffba195c124688e6ab00cc063a"
 
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
-hash = "fc2550d4323784c93b9039eba8a6f0ad9f1cdd1b93baae3c14a9be012712d183"
+hash = "96b6c001ee7c64667505273ebb28060d936756a8391b388db06e6a12e6b774ec"
 
 [[files]]
 file = "kubejs/server_scripts/silver_unify.js"
