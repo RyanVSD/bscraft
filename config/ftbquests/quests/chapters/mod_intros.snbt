@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "mod_intros"
 	group: "74B1BA594F92A277"
+	icon: {
+		id: "minecraft:writable_book"
+	}
 	id: "5791C2B505EA90D5"
 	images: [ ]
 	order_index: 1

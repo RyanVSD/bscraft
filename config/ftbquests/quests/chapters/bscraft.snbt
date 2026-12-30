@@ -4,6 +4,9 @@
 	default_quest_shape: ""
 	filename: "bscraft"
 	group: "74B1BA594F92A277"
+	icon: {
+		id: "farmersdelight:organic_compost"
+	}
 	id: "76DBBD92383E0D28"
 	images: [{
 		height: 2.5555555555555554d

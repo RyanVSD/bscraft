@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "neo_vitae"
 	group: "6F1436ACE771B85F"
+	icon: {
+		id: "neovitae:ara_vitae"
+	}
 	id: "6AC26E9727C78A26"
 	images: [{
 		height: 3.25d

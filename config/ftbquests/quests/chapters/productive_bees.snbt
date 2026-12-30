@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "productive_bees"
 	group: "6FA16E0457753DB1"
+	icon: {
+		id: "productivebees:advanced_oak_beehive"
+	}
 	id: "01E11A024D91E3DB"
 	images: [ ]
 	order_index: 3

@@ -4,6 +4,12 @@
 	default_quest_shape: ""
 	filename: "occultism"
 	group: "6FA16E0457753DB1"
+	icon: {
+		components: {
+			"ftbquests:icon": "occultism:block/spirit_fire_0"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "11DBB1634DBF97AB"
 	images: [{
 		height: 3.3333333333333335d
