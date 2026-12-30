@@ -4,6 +4,12 @@
     "oritech:raw_uranium_block",
     "oritech:deepslate_uranium_ore",
     "oritech:uranium_crystal",
-    "oritech:resource_node_uranium"
+    "oritech:resource_node_uranium",
+    "iceandfire:silver_ore",
+    "iceandfire:deepslate_silver_ore",
+    "productivebees:advanced_quark_azalea_beehive",
+    "productivebees:advanced_quark_blossom_beehive",
+    "iceandfire:raw_silver",
+    "iceandfire:raw_silver_block"
   ]
 }
