@@ -35,7 +35,7 @@ ServerEvents.recipes(event => {
   const data = type => ({ 'minecraft:entity_data': { id: 'productivebees:configurable_bee', type: 'productivebees:' + type } })
   const bee = type => ({ type: 'productivebees:component', components: data(type), items: egg })
   const result = type => ({ id: egg, count: 1, components: data(type) })
-  const times = (n, item) => Array(n).fill({ item: item })
+  const times = (n, item) => { var list = []; for (var i = 0; i < n; i++) list.push({ item: item }); return list }
   const add = (name, recipe) => event.custom(recipe).id('bscraft:bees/' + name)
 
   add('sculk', {
