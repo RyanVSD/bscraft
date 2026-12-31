@@ -262,7 +262,7 @@ hash = "efe3d0e62a4a746b48d81e901b68d41323c01bad324999bc5739351e59f34045"
 
 [[files]]
 file = "kubejs/server_scripts/bee_rework.js"
-hash = "2562097079f2e41be45e78b2276833fe97ba9ec8a6ad7695c01df78ac4bcd0ab"
+hash = "16c2b6a22c0e80b69a10fac688ec813f1dc85066252bc1b63565053dcda50bbc"
 
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
