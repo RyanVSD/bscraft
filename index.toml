@@ -97,6 +97,10 @@ file = "config/iceandfire/iaf-common.json"
 hash = "ef6eb43572f1a386114001b50c36983248eae0e8be10dcd028d663beba1abfb2"
 
 [[files]]
+file = "config/jei/blacklist.json"
+hash = "fdfb72f83391355ad5676a4f78449a8a9a7edbac1b159fcd22f6af418409884a"
+
+[[files]]
 file = "config/oritech-common.toml"
 hash = "0f652b2079058db5dea57ee8fda68b70a69dc518a3391f72df55711cc58cfb75"
 
@@ -215,6 +219,58 @@ hash = "18186911135bff2ba7e12501ddd4df60acb20e47c7721843bbd6aa5b7ac612f1"
 [[files]]
 file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
 hash = "4f395fca03ecedf365b5bd8e3a91d33080d775ffba195c124688e6ab00cc063a"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/ae2/fluix.json"
+hash = "8d25364c31d20688b51849e80bdf8dad0f19e5cc1b45be795a8253be22cefc26"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/ae2/spacial.json"
+hash = "72beee14a5f472d44008b6e14e9304340cb199fe569336d5757135ab93c61192"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/ars_nouveau/arcane.json"
+hash = "e9c08fe438f02c34dba733195dff73057f0e2985f22f569fc2f03663774963f7"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/experience.json"
+hash = "c16918bec42a141e4f838a9d213511e99d61b1ac118d9d01941b508a0003ed8f"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/irons_spellbooks/arcane_essence.json"
+hash = "80b9d48930b96c1753dbc8fd939df74a4def54d6d815dd236114a0014a63a174"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/occultism/iesnium.json"
+hash = "32961963fd44844dd9535bfe53e30e6cc95482a057cdb081a4a66e7d44bf7720"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/mithril.json"
+hash = "ffba59cfb32a15754ac6c8f0121eedd7d7814efb4de69803307fce30083bef2c"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/radioactive.json"
+hash = "46006d3d839fd1a95289de1a6c695c69bcd49e5918555b0aca3c9bc0da25669b"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/silver.json"
+hash = "00c0885601a73379aca6bd7e284dd172f6d4f87df334f7c25d097241e5a55645"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/sculk.json"
+hash = "d13683bd7861ea08bed1a0ba5bdbda93804abcf1d93ae22d597bac80dd6ae4eb"
+
+[[files]]
+file = "kubejs/data/productivebees/tags/block/flowers/radioactive.json"
+hash = "efe3d0e62a4a746b48d81e901b68d41323c01bad324999bc5739351e59f34045"
+
+[[files]]
+file = "kubejs/data/productivebees/tags/item/flowers/radioactive.json"
+hash = "efe3d0e62a4a746b48d81e901b68d41323c01bad324999bc5739351e59f34045"
+
+[[files]]
+file = "kubejs/server_scripts/bee_rework.js"
+hash = "fcb9b0e339ea3559aa303c7762dfd3962cd8325233c0d5cad057897cab824c36"
 
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
@@ -611,6 +667,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "50b96995b4ccd7f03f0f6b902d6ae14320ffc769e98397dfd4b18068065e0067"
 metafile = true
 
 [[files]]

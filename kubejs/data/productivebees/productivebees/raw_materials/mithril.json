@@ -1,0 +1,17 @@
+{
+  "primaryColor": "#0b2638",
+  "secondaryColor": "#0e6a61",
+  "particleColor": "#92e7ae",
+  "flowerTag": "productivebees:flowers/mithril",
+  "beeTexture": "productivebees:textures/entity/bee/mithril/bee",
+  "conditions": [
+    {
+      "value": {
+        "tag": "productivebees:flowers/mithril",
+        "type": "neoforge:tag_empty"
+      },
+      "type": "neoforge:not"
+    }
+  ],
+  "selfbreed": false
+}
