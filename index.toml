@@ -97,6 +97,10 @@ file = "config/iceandfire/iaf-common.json"
 hash = "ef6eb43572f1a386114001b50c36983248eae0e8be10dcd028d663beba1abfb2"
 
 [[files]]
+file = "config/jei/blacklist.json"
+hash = "fdfb72f83391355ad5676a4f78449a8a9a7edbac1b159fcd22f6af418409884a"
+
+[[files]]
 file = "config/oritech-common.toml"
 hash = "0f652b2079058db5dea57ee8fda68b70a69dc518a3391f72df55711cc58cfb75"
 
@@ -241,6 +245,10 @@ file = "kubejs/data/productivebees/productivebees/occultism/iesnium.json"
 hash = "32961963fd44844dd9535bfe53e30e6cc95482a057cdb081a4a66e7d44bf7720"
 
 [[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/mithril.json"
+hash = "ffba59cfb32a15754ac6c8f0121eedd7d7814efb4de69803307fce30083bef2c"
+
+[[files]]
 file = "kubejs/data/productivebees/productivebees/raw_materials/radioactive.json"
 hash = "46006d3d839fd1a95289de1a6c695c69bcd49e5918555b0aca3c9bc0da25669b"
 
@@ -262,7 +270,7 @@ hash = "efe3d0e62a4a746b48d81e901b68d41323c01bad324999bc5739351e59f34045"
 
 [[files]]
 file = "kubejs/server_scripts/bee_rework.js"
-hash = "16c2b6a22c0e80b69a10fac688ec813f1dc85066252bc1b63565053dcda50bbc"
+hash = "fcb9b0e339ea3559aa303c7762dfd3962cd8325233c0d5cad057897cab824c36"
 
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
