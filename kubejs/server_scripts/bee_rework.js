@@ -1,6 +1,8 @@
 // Bee rework: removed bees keep existing in the world, they just can't be obtained
 ServerEvents.recipes(event => {
   const removed = [
+    'bee_breeding/alloys/mithril_bee',
+    'bee_breeding/alloys/steel_bee',
     'bee_conversion/oritech/strange_matter_bee',
     'bee_conversion/oritech/sheol_fire_bee',
     'bee_conversion/oritech/sulfuric_acid_bee',
