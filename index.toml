@@ -662,6 +662,11 @@ hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "50b96995b4ccd7f03f0f6b902d6ae14320ffc769e98397dfd4b18068065e0067"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
 metafile = true
