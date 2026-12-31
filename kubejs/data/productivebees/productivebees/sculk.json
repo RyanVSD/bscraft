@@ -1,0 +1,18 @@
+{
+  "primaryColor": "#141414",
+  "secondaryColor": "#141414",
+  "particleColor": "#141414",
+  "flowerBlock": "minecraft:sculk_shrieker",
+  "beeTexture": "productivebees:textures/entity/bee/sculk/bee",
+  "selfbreed": true,
+  "attributes": {
+    "temper": "temper.aggressive",
+    "behavior": "behavior.nocturnal"
+  },
+  "passiveEffects": [
+    {
+      "effect": "minecraft:darkness",
+      "duration": 60
+    }
+  ]
+}
