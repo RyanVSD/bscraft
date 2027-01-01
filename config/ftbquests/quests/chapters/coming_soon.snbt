@@ -7,13 +7,690 @@
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "525ACC09955148B5"
-		tasks: [{
-			id: "41024A15EF63044E"
-			type: "checkmark"
-		}]
-		x: 1.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			id: "525ACC09955148B5"
+			tasks: [{
+				id: "41024A15EF63044E"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["41F2620CE97A8184"]
+			id: "7F236174F0478B3F"
+			tasks: [{
+				id: "52243E8BDB22C51F"
+				item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["525ACC09955148B5"]
+			id: "41F2620CE97A8184"
+			tasks: [{
+				id: "318E1D92E2AF6B0E"
+				item: { count: 1, id: "irons_spellbooks:ancient_knowledge_fragment" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7F236174F0478B3F"]
+			id: "13BCDEF97BB06C7D"
+			tasks: [{
+				id: "1F3C50E19BC1CB58"
+				item: { components: { "ftbfiltersystem:filter": "or(component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:pocket_dimension\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:eldritch_blast\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:telekinesis\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:planar_sight\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:sonic_boom\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:sculk_tentacles\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:abyssal_shroud\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0AB56BC99E426FCD"
+				"1A9B1673581AB19C"
+			]
+			id: "0771C19679734A6A"
+			tasks: [{
+				id: "28D8A4FC61A65C2D"
+				structure: "irons_spellbooks:citadel"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22A419F501975F25"]
+			id: "5D221427610278DB"
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:item/decrepit_scythe"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "19D07605A13416EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0771C19679734A6A"]
+			id: "22A419F501975F25"
+			tasks: [{
+				id: "4AAF9C03B9562993"
+				item: { count: 1, id: "irons_spellbooks:cinderous_soulcaller" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D221427610278DB"]
+			id: "6E8B6F6687390EFA"
+			tasks: [{
+				id: "153ACB89F02B6F58"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:paladin_chestplate" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5D221427610278DB"]
+			id: "367AF94B683954D7"
+			tasks: [{
+				id: "1F63BE312C7FEE64"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:infernal_sorcerer_chestplate" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D221427610278DB"]
+			id: "638349C774E5076C"
+			tasks: [{
+				id: "21F0E344C8C22F44"
+				item: { count: 1, id: "irons_spellbooks:speed_boots" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5D221427610278DB"]
+			id: "31F0530A411F25CC"
+			tasks: [{
+				id: "24671F57AA4A0A01"
+				item: { count: 1, id: "irons_spellbooks:decrepit_scythe" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5D221427610278DB"]
+			id: "19367F0F4AC02991"
+			tasks: [{
+				id: "7225420B098F0799"
+				item: { count: 1, id: "irons_spellbooks:betrayer_signet" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0AB56BC99E426FCD"
+				"442A0F5D98133AF2"
+			]
+			id: "10998647151967B0"
+			tasks: [{
+				id: "5A74E21959C3DA4F"
+				structure: "irons_spellbooks:catacombs"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10998647151967B0"]
+			id: "621F10F249CB757E"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/gui/boss_bar/life_remain_skull.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "524ED6047076ACB8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["621F10F249CB757E"]
+			id: "3F56E41606284349"
+			tasks: [{
+				id: "27D414553DD662DD"
+				item: { count: 1, id: "irons_spellbooks:blood_staff" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["621F10F249CB757E"]
+			id: "493F85ECF152F077"
+			tasks: [{
+				id: "047BAC1FEFABCA3E"
+				item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "irons_spellbooks:raise_dead": 2 } }, "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:blood_slash", index: 0, level: 5, locked: 1b }, { id: "irons_spellbooks:blood_step", index: 1, level: 5, locked: 1b }, { id: "irons_spellbooks:ray_of_siphoning", index: 2, level: 5, locked: 1b }, { id: "irons_spellbooks:blaze_storm", index: 3, level: 5, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["525ACC09955148B5"]
+			id: "0AB56BC99E426FCD"
+			tasks: [{
+				id: "220601485646FE88"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0AB56BC99E426FCD"
+				"66D20A3A6FD65022"
+			]
+			id: "0FF479D2FAAD358C"
+			tasks: [{
+				id: "533098B25EB59024"
+				structure: "cataclysm:soul_black_smith"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0FF479D2FAAD358C"]
+			id: "687E2420C00430BA"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: {
+					id: "cataclysm:netherite_effigy"
+				}
+				id: "1C4D80E033B0132B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["687E2420C00430BA"]
+			id: "73A8FCFF714C8ADB"
+			tasks: [{
+				id: "0A8D9E85A4444904"
+				item: { count: 1, id: "cataclysm:monstrous_helm" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			id: "66D20A3A6FD65022"
+			optional: true
+			tasks: [{
+				id: "65C4AD3B1AE3A02F"
+				item: { count: 1, id: "cataclysm:monstrous_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["687E2420C00430BA"]
+			id: "4097E359D9100526"
+			tasks: [{
+				id: "1502E96F7049A95F"
+				item: { count: 1, id: "cataclysm:infernal_forge" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["687E2420C00430BA"]
+			id: "44E00B613915F803"
+			tasks: [{
+				id: "239DF175883630CD"
+				item: { count: 1, id: "cataclysm:netherite_effigy" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"0AB56BC99E426FCD"
+				"7345B13D9C0C80D7"
+			]
+			id: "663160D04727411E"
+			tasks: [{
+				id: "3FB57CB4FDFBA6C4"
+				structure: "cataclysm:ancient_factory"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["663160D04727411E"]
+			id: "241B02AF883AD800"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: {
+					id: "cataclysm:witherite_block"
+				}
+				id: "01292BF0D964B184"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			id: "7345B13D9C0C80D7"
+			optional: true
+			tasks: [{
+				id: "41C17CA35DCD54C5"
+				item: { count: 1, id: "cataclysm:mech_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["241B02AF883AD800"]
+			id: "788B31E9FC27DEF4"
+			tasks: [{
+				id: "260A587D3E9B84B1"
+				item: { count: 1, id: "cataclysm:mechanical_fusion_anvil" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["241B02AF883AD800"]
+			id: "6B50504607D3663D"
+			tasks: [{
+				id: "144AA4282A9901A8"
+				item: { count: 1, id: "cataclysm:meat_shredder" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["241B02AF883AD800"]
+			id: "2EE41500487A9987"
+			tasks: [{
+				id: "3B5F6382219646A1"
+				item: { count: 1, id: "cataclysm:wither_assault_shoulder_weapon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["241B02AF883AD800"]
+			id: "74A7E6AF52583CF9"
+			tasks: [{
+				id: "6512FBC471B2634F"
+				item: { components: { "cataclysm:laser_gatling": 0b }, count: 1, id: "cataclysm:laser_gatling" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			id: "1A9B1673581AB19C"
+			optional: true
+			tasks: [{
+				id: "51E5912D451ECD76"
+				item: { count: 1, id: "irons_spellbooks:wayward_compass" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			id: "442A0F5D98133AF2"
+			tasks: [{
+				id: "0BF5C5E0E1960829"
+				item: { count: 1, id: "irons_spellbooks:furled_map_citadel" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["05F30701B0469C79"]
+			id: "254AA3A46800F7BC"
+			tasks: [{
+				id: "0618CD6450C67C35"
+				structure: "cataclysm:acropolis"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["254AA3A46800F7BC"]
+			id: "6A173B7DC0BC0040"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:item/music_disc_scylla"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "72185190AA7F6C06"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6A173B7DC0BC0040"]
+			id: "24378DB07364A66C"
+			tasks: [{
+				id: "0DE024A9BA715FCA"
+				item: { count: 1, id: "cataclysm:astrape" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6A173B7DC0BC0040"]
+			id: "208D9784FEFF931F"
+			tasks: [{
+				id: "323CA2B74B3965D8"
+				item: { count: 1, id: "cataclysm:ceraunus" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A173B7DC0BC0040"]
+			id: "09690E3FB4E81111"
+			tasks: [{
+				id: "5EE5DFA047A4DF9C"
+				item: { count: 1, id: "cataclysm:azure_sea_shield" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			id: "05F30701B0469C79"
+			tasks: [{
+				id: "745A09310C484CD9"
+				item: { count: 1, id: "cataclysm:storm_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["760036E52EF3BBAA"]
+			id: "1BD27326E0A700A5"
+			tasks: [{
+				id: "3100BAAA687BA741"
+				item: { count: 1, id: "oritech:jetpack_exo_elytra" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["760036E52EF3BBAA"]
+			id: "0034E8C3A2EE85D0"
+			tasks: [{
+				id: "530DECC5706D336C"
+				item: { count: 1, id: "oritech:augment_application_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0034E8C3A2EE85D0"]
+			id: "28EDB47CEC18EA3C"
+			tasks: [{
+				id: "3873812AE5B5FF8B"
+				item: { count: 1, id: "oritech:simple_augment_station" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0034E8C3A2EE85D0"]
+			id: "7151F3738F3D038C"
+			tasks: [{
+				id: "577EA5683A461FB2"
+				item: { count: 1, id: "oritech:advanced_augment_station" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0034E8C3A2EE85D0"]
+			id: "2E5998FEA5F5CB5B"
+			tasks: [{
+				id: "1F0E4D17008B218D"
+				item: { count: 1, id: "oritech:arcane_augment_station" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["39F7EC8591F2759D"]
+			id: "3107B8A95EDDD4B8"
+			tasks: [{
+				icon: {
+					id: "oritech:black_hole_block"
+				}
+				id: "0A26DB57A7A0DC9C"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "oritech:black_hole_block"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["760036E52EF3BBAA"]
+			id: "39F7EC8591F2759D"
+			tasks: [{
+				id: "326096F2906F2700"
+				item: { count: 1, id: "oritech:accelerator_controller" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["760036E52EF3BBAA"]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "1BAB6FE544E3E51D"
+			tasks: [
+				{
+					id: "3033C6363E601067"
+					item: { count: 1, id: "oritech:reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "2FD59B9AA61930D4"
+					item: { count: 1, id: "oritech:reactor_wall" }
+					type: "item"
+				}
+				{
+					id: "62C5217A291F74A8"
+					item: { count: 1, id: "oritech:reactor_rod" }
+					type: "item"
+				}
+				{
+					id: "3CFD2B7B917E35CF"
+					item: { count: 1, id: "oritech:reactor_heat_pipe" }
+					type: "item"
+				}
+				{
+					id: "5276F4A7C7B7E9A8"
+					item: { count: 1, id: "oritech:reactor_vent" }
+					type: "item"
+				}
+				{
+					id: "47ACE92AE67EBD40"
+					item: { count: 1, id: "oritech:reactor_fuel_port" }
+					type: "item"
+				}
+				{
+					id: "7C428D2F84E1C6D6"
+					item: { count: 1, id: "oritech:reactor_absorber_port" }
+					type: "item"
+				}
+				{
+					id: "36CBFF5453BA6922"
+					item: { count: 1, id: "oritech:reactor_energy_port" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["760036E52EF3BBAA"]
+			id: "08D20B334574778F"
+			tasks: [{
+				id: "3924178D975E28F4"
+				item: { count: 1, id: "oritech:portable_laser" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["72B975EB04401025"]
+			id: "058315D7C86A2734"
+			tasks: [{
+				id: "1C0CED5C0C31268F"
+				item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["058315D7C86A2734"]
+			id: "0935A0DF8FBC1D49"
+			tasks: [{
+				id: "5A9D6CC777D08123"
+				item: { count: 1, id: "create_enchantment_industry:super_enchanting_template" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["525ACC09955148B5"]
+			id: "72B975EB04401025"
+			tasks: [{
+				id: "171F7F1973798671"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			id: "760036E52EF3BBAA"
+			tasks: [{
+				id: "39399FCF4F6806B7"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["058315D7C86A2734"]
+			id: "18E6232A945D7F59"
+			tasks: [{
+				id: "0E94FC691413F667"
+				item: { count: 1, id: "create_enchantment_industry:experience_cake" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["72B975EB04401025"]
+			id: "56AE76EB421B2EEC"
+			tasks: [{
+				id: "2104D8B3FAD3C250"
+				item: { count: 1, id: "oritech:enchantment_catalyst_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["56AE76EB421B2EEC"]
+			id: "06D27B9471E65FB8"
+			tasks: [{
+				id: "246C844C91C9B17A"
+				item: { count: 1, id: "oritech:enchanter_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["56AE76EB421B2EEC"]
+			id: "21BCB531FE55F65D"
+			tasks: [{
+				id: "6A7D66886F513EAA"
+				item: { count: 1, id: "oritech:wither_crop_block" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+	]
 }

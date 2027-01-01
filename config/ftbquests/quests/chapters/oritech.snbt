@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oritech"
+	group: "6FA16E0457753DB1"
+	icon: {
+		id: "oritech:assembler_block"
+	}
+	id: "07AAB10985E522CC"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3D966DCEECBD82E6"
+			tasks: [{
+				id: "1CD4060BF440111F"
+				item: { count: 1, id: "oritech:nickel_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D966DCEECBD82E6"]
+			id: "6DDEA1F87903D8E2"
+			tasks: [{
+				id: "3C8CE6C20311769C"
+				item: { count: 1, id: "oritech:basic_generator_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DDEA1F87903D8E2"]
+			id: "0C8B35F5E3EB0921"
+			tasks: [{
+				id: "66E9C52413DB8B21"
+				item: { count: 1, id: "oritech:pulverizer_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0582B5DAB11D813B"
+				"0C8B35F5E3EB0921"
+			]
+			id: "27703ABEC433B61C"
+			tasks: [{
+				id: "240168493EBFF9DC"
+				item: { count: 1, id: "oritech:assembler_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27703ABEC433B61C"]
+			id: "0DB49995B49179B1"
+			tasks: [{
+				id: "1AFB93D0ED0498E0"
+				item: { count: 1, id: "oritech:centrifuge_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0582B5DAB11D813B"]
+			id: "37A37816BAC6D3FA"
+			tasks: [{
+				id: "030FD08DB7945039"
+				item: { count: 1, id: "oritech:foundry_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DDEA1F87903D8E2"]
+			id: "7EB3FCF001380002"
+			tasks: [{
+				id: "629EA3C77A65A848"
+				item: { count: 1, id: "oritech:energy_pipe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27703ABEC433B61C"]
+			id: "6066C01EF582437F"
+			tasks: [{
+				id: "5B7A4FB83138C1C3"
+				item: { count: 1, id: "oritech:machine_speed_addon" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6066C01EF582437F"
+				"07A9D1350DFD546E"
+			]
+			id: "1F15C480A0DD1D26"
+			tasks: [{
+				id: "4E67301D503C73CE"
+				item: { count: 1, id: "oritech:machine_extender" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1F15C480A0DD1D26"]
+			id: "611AB9DAA1A0E8F2"
+			tasks: [{
+				id: "69C94AA69DF90903"
+				item: { count: 1, id: "oritech:capacitor_addon_extender" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0DB49995B49179B1"]
+			icon: {
+				id: "oritech:laser_arm_block"
+			}
+			id: "4B78DC6073DACC4D"
+			tasks: [
+				{
+					id: "0F5B27A5E4A663CD"
+					item: { count: 1, id: "oritech:laser_arm_block" }
+					type: "item"
+				}
+				{
+					id: "08DBD27403298130"
+					item: { count: 1, id: "oritech:target_designator" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B78DC6073DACC4D"]
+			id: "78BFFCB1E9B83355"
+			tasks: [{
+				id: "24414EBD8AAB36E5"
+				item: { count: 1, id: "oritech:atomic_forge_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "0582B5DAB11D813B"
+			tasks: [{
+				id: "130537E3D167A94B"
+				item: { count: 1, id: "oritech:machine_core_1" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0582B5DAB11D813B"]
+			id: "07A9D1350DFD546E"
+			tasks: [{
+				id: "0A9FEF2B69AE88BF"
+				item: { count: 1, id: "oritech:machine_core_2" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["07A9D1350DFD546E"]
+			id: "66E4ED21826A111E"
+			tasks: [{
+				id: "15A986A0022FDCD6"
+				item: { count: 1, id: "oritech:machine_core_3" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["66E4ED21826A111E"]
+			id: "6C480AC2311A4D80"
+			tasks: [{
+				id: "34512FE6D79F8DF3"
+				item: { count: 1, id: "oritech:machine_core_4" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"78BFFCB1E9B83355"
+				"611AB9DAA1A0E8F2"
+				"6C480AC2311A4D80"
+			]
+			id: "4CB2C35F04C952D0"
+			tasks: [{
+				id: "2C16ED9E1652646C"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6DDEA1F87903D8E2"
+				"16E5498A1D0C07EB"
+			]
+			id: "515573D82FFB49FD"
+			tasks: [{
+				id: "5823B7C09568BC5F"
+				item: { count: 1, id: "oritech:lava_generator_block" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "16E5498A1D0C07EB"
+			tasks: [{
+				id: "6C4F323EB2255AD1"
+				item: { count: 1, id: "oritech:fluid_pipe" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+	]
+}
