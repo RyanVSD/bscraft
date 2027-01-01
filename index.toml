@@ -94,7 +94,7 @@ hash = "fdfb72f83391355ad5676a4f78449a8a9a7edbac1b159fcd22f6af418409884a"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "ff4cb525d910b098865bba22a2227f4dc371cbe54d6e2cbdeb68d80ae2bee9e0"
+hash = "bf54ba92a7e45285f07926a3b03ff25f75fa0145d5919f175fe214d91e57cc38"
 
 [[files]]
 file = "config/sparsestructures.json5"
@@ -263,6 +263,14 @@ hash = "efe3d0e62a4a746b48d81e901b68d41323c01bad324999bc5739351e59f34045"
 [[files]]
 file = "kubejs/server_scripts/bee_rework.js"
 hash = "fcb9b0e339ea3559aa303c7762dfd3962cd8325233c0d5cad057897cab824c36"
+
+[[files]]
+file = "kubejs/server_scripts/catalyst_tooltip.js"
+hash = "878fc9b58820e863a411eeeade3490ebd5d56ddd89c9f32c003cfd45967dfa2c"
+
+[[files]]
+file = "kubejs/server_scripts/enchant_clamp.js"
+hash = "8661a650b52aa817405546f98740459f994ae6389dcc12d014a276b871cb3251"
 
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
