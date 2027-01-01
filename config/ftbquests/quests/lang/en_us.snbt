@@ -1,15 +1,13 @@
 {
 	chapter.01E11A024D91E3DB.title: "Productive bees"
-	chapter.04E0B9E20002F3DE.title: "Stage 5"
-	chapter.05661331DC09FE19.title: "Stage 1"
+	chapter.07AAB10985E522CC.title: "Oritech"
 	chapter.11DBB1634DBF97AB.title: "Occultism"
 	chapter.1AB04C932C7445F9.title: "Irons Gems and Jewelry"
-	chapter.24942CA576915066.title: "Stage 2"
-	chapter.2B826D63913FAB33.title: "Stage 3"
-	chapter.2EA5D74F88732E75.title: "Coming soon"
+	chapter.2581771D46AD3941.title: "Create"
+	chapter.2EA5D74F88732E75.title: "Optional goals"
 	chapter.36BF4F4D07DA1260.title: "Storage"
 	chapter.39C523D78F4CDFA5.title: "Ars Nouveau"
-	chapter.4A352AEA17801854.title: "Stage 4"
+	chapter.49BB390E73042D1D.title: "Cool things!"
 	chapter.55D4678AB74F3B98.title: "Backpacks"
 	chapter.5791C2B505EA90D5.title: "Mod Intros"
 	chapter.6AC26E9727C78A26.title: "Neo Vitae"
@@ -19,7 +17,6 @@
 	chapter_group.6F1436ACE771B85F.title: "Gearing up"
 	chapter_group.6FA16E0457753DB1.title: "Things to do"
 	chapter_group.74B1BA594F92A277.title: "Getting started"
-	chapter_group.7A738672FF8CE1C2.title: "Super Poopium"
 	quest.006C7A828A5DF731.quest_desc: ["Fluids inside of backpacks too!"]
 	quest.00AFA11E05B4FB58.quest_desc: ["Ritual bowls hold your items for rituals"]
 	quest.00AFA11E05B4FB58.title: "Bowls"
@@ -39,65 +36,110 @@
 		"{\"ftb:custom\":\"pagebreak\"}"
 		"You can also make potions in here too"
 	]
+	quest.05404D1E69416AE8.title: "Find the magnetic caves"
+	quest.0582B5DAB11D813B.quest_desc: ["Larger machines require cores to be assembled. Right click on the machine block to see where to put them. You can also right click the cores on the machine to auto place them."]
 	quest.05F11D94A07FBC36.quest_desc: ["Burn demons dream fruit to create spirit fire"]
+	quest.05F30701B0469C79.quest_desc: ["Use to find the acropolis"]
 	quest.06999AE86FAFD5E7.quest_desc: ["Put your spellbook and a spell scroll to inscribe it. Now you can permenantly cast that spell! You can also remove scrolls from your books as well."]
+	quest.06D27B9471E65FB8.quest_desc: ["Accept souls to enchant"]
 	quest.06EE1681E7AF4257.quest_desc: ["Kill pigs with a butcher knife to get tallow and craft candles"]
 	quest.06EE1681E7AF4257.title: "Get candles"
 	quest.075603F8D8E5A4AF.quest_desc: ["Like sophisticated backpacks, sophisticated storage has lots of upgrades!"]
+	quest.0771C19679734A6A.title: "Find a citadel"
 	quest.08AD55F881CD48B8.quest_desc: ["Lets you stop having to eat demons dream to see the other world"]
+	quest.0935A0DF8FBC1D49.quest_desc: ["Use super enchanting templates to get super enchants"]
+	quest.0935A0DF8FBC1D49.title: "Super enchantment"
+	quest.0B811F4C3C797EA8.quest_desc: ["Create has trains for long distance infrastructure"]
 	quest.0C89A0A6BF442B62.quest_desc: ["Sturdy bee cages are never used up, but hard to obtain"]
+	quest.0C8B35F5E3EB0921.quest_desc: ["Crushes up items into dust!"]
+	quest.0CAC1B48606196E2.quest_desc: ["REDDIT ASSEMBLE"]
+	quest.0DB49995B49179B1.quest_desc: ["The centrifuge unlocks even more crafts!"]
 	quest.0E1CC13F33199632.quest_desc: ["Small passive power generation"]
+	quest.0FF479D2FAAD358C.title: "Find the soul forge"
 	quest.0FF89C12191BC65C.quest_desc: ["To get your first autocrafting, first have a crafting CPU set up (at least 1 processor and storage). Then, set a pattern provider next to the molecular assembler and put your crafting pattern in it. Now in your network, that item should have a plus indicating you can request it to be crafted. Middle click to do so! "]
+	quest.0FFFF63C0F48E4D9.quest_desc: ["Want to keep you farms always loaded, use chunk loaders! Don't go too crazy though since too many loaded chunks will lag"]
 	quest.10023E9E8736D803.quest_desc: ["Lets your hive store extra bees"]
 	quest.10023E9E8736D803.title: "Make expansion boxes"
+	quest.10998647151967B0.title: "Find a catacombs"
 	quest.112F64B11A09F971.quest_desc: ["Welcome to BSCraft! This is supposed to be a chill sandbox so do whatever and have fun! This questbook is supposed to help give direction for learning mods or some example goals."]
+	quest.114334B747803B18.quest_desc: ["Ultimate storage"]
+	quest.114334B747803B18.title: "Stabilized Storage actuator"
 	quest.119D65FA146EE111.quest_desc: ["Automatically crafts items into compacted versions, useful for saving space"]
 	quest.11B5BC1EBB34A508.quest_desc: ["Get an iron bee!"]
+	quest.11D754AEDC20B49C.title: "Find the abysssal chasm"
 	quest.12B1A27E2F5AC64F.quest_desc: ["Upgraded orb!"]
 	quest.12D343AAF07637DE.quest_desc: ["Fluix cables are the base connector for AE2."]
 	quest.12ED9B1545476D9D.quest_desc: ["Pickup and move mobs easily"]
+	quest.13BCDEF97BB06C7D.title: "Eldritch spells"
 	quest.15623A376534DE89.quest_desc: ["Basic resource of ars "]
 	quest.15C664E62312962E.quest_desc: ["Lets you easily breed bees inside of bee cages "]
 	quest.16349FAC5EA2F8B5.quest_desc: [""]
+	quest.16E5498A1D0C07EB.quest_desc: ["Fluid pipes let you move fluids easily"]
+	quest.1760724F9E626D3A.quest_desc: ["Self explanatory"]
 	quest.17DE4DFE8519D760.quest_desc: ["Sophisticated storage adds upgradeable chests/barrels plus more. "]
 	quest.17DE4DFE8519D760.title: "Sophisticated Storage"
 	quest.17FF9E33ECAC0006.quest_desc: ["Advanced beehives gain an inventory to store bee output!"]
 	quest.17FF9E33ECAC0006.title: "Advanced beehive"
 	quest.180C1550053F716A.quest_desc: ["Toss andesite/diorite in spirit fire to get otherstone or otherrock (whichever you think looks nicer)"]
 	quest.180C1550053F716A.title: "Otherstone"
+	quest.18E6232A945D7F59.quest_desc: ["Enables blazes to run in super enchanting mode"]
 	quest.18EC4377984AF0F4.quest_desc: ["Get a coal bee!"]
 	quest.193CE2368F568C4F.quest_desc: ["Sentient armor grows with you and can become very strong. By this point you have mastered blood magic, continue progressing!"]
 	quest.19DAF11C0EE08D05.quest_desc: ["Easily lets you feed honey treats to grow bees up"]
 	quest.1A3EDD6D37425776.quest_desc: ["Obtain the tattered tome to get started with ars!"]
 	quest.1A594C12260F38E4.quest_desc: ["Find a meteorite, and break the mysterious cube within to start with AE2"]
 	quest.1A594C12260F38E4.title: "Meteorite"
+	quest.1A9B1673581AB19C.quest_desc: ["Use to find the catacombs"]
+	quest.1BAB6FE544E3E51D.title: "Build a nuclear reactor"
+	quest.1BD27326E0A700A5.quest_desc: ["Boosted elytra pack"]
 	quest.1D471313E03E5654.quest_desc: ["Used to create essences and source gems"]
+	quest.1F15C480A0DD1D26.quest_desc: ["The addon extender gives your machine more addon slots. Each higher machine tier lets you put another addon extender to your machine. "]
+	quest.21BCB531FE55F65D.quest_desc: ["Grow souls to power your arcane catalysts"]
+	quest.21D8E3853D7E8ED7.quest_desc: ["Solidifies mobs in resin"]
 	quest.22104799F7D6BDCD.quest_desc: ["You can bind the orb to your altar, and use it to add EV"]
+	quest.22A419F501975F25.quest_desc: ["Use it in the citadel arena center to summon tyros. Be prepared for a difficult fight"]
+	quest.23B5AFA4550B53D8.quest_desc: ["You can save or find schematics online, and use the schamtic cannon to essentially print them into this server! You still need all the blocks though"]
+	quest.241B02AF883AD800.title: "Kill the Harbinger"
+	quest.242F4C1A8E85807B.quest_desc: ["The soul gem can store mobs in your inventory easily!"]
+	quest.254AA3A46800F7BC.title: "Find the cursed pyramid"
+	quest.2562B3393143E209.quest_desc: ["Better soil that grows crops faster, also trample proof when tilled"]
 	quest.258B24791698C4C0.quest_desc: ["The base resource of the AE2 mod. Find within the meteor. If you find flawless budding crystals, they will produce infinitely. You cannot pick these up with silk touch or they will get damaged!"]
 	quest.25C041ED2E869900.quest_desc: ["Building a quantum link lets you transfer channels and also give your wireless terminal infinite distance (using a quantum link card in your wireless terminal)"]
 	quest.26D909DCD97FF8C6.quest_desc: ["Eat the demons dream fruit to gain the ability to see otherworld trees. After getting some, your early goal should be getting an otherworldly sapling trader to farm these. Or farm them with bees!"]
 	quest.26EF5E76592D6EED.quest_desc: ["The ara vitae uses EV to create new items. It will drain life from you to generate EV at first."]
 	quest.2752423F8BB28923.quest_desc: ["As with vanilla, villages are great for starting out!"]
 	quest.2752423F8BB28923.title: "Find a village"
+	quest.27703ABEC433B61C.quest_desc: ["The assembler lets you craft many new components, and old ones for much cheaper!"]
+	quest.288040AC01DB9751.quest_desc: ["Item pipes let you move items around much cheaper and faster than hoppers. Right click on pipes with any wrench to remove/add connections. Right click an end to switch it from extracting mode."]
 	quest.28E98F2B4CD25EE8.quest_desc: ["Create wireless terminals to access your network from far away!"]
 	quest.28EA583C4F52E797.quest_desc: ["Sophisticated storage is a great early to mid game storage solution! It has many upgrades like sophisticated backpacks"]
 	quest.28EA583C4F52E797.title: "Sophisticated Storage"
+	quest.29004F215F100FDD.title: "Forlorn Tablet"
+	quest.2A6FDD5A61BE3FF5.quest_desc: ["Place over a campfire to cook food quickly! Doubles as a pretty good weapon, and enchanting with fire aspect makes it cook even faster"]
 	quest.2BE5D4D3F3B9B406.quest_desc: ["The storage lecturn lets you link together chests and access them from one central point with a crafting table! More bookwyrms means more chests, and it works with sophisticated storage chests. Great early game."]
 	quest.2E074B33635803E8.quest_desc: ["On the right of your inventory you see the JEI menu. This menu is ESSENTIAL for modded minecraft. You can search any items here. Left clicking an item shows you ways to obtain it, and right clicking shows what crafts its used in. Click through the tabs at the top to see different crafting devices."]
+	quest.2E120B0CDC57A61C.quest_desc: ["Apply your genes to a honey treat, feed it to a bee to apply the trait, and boom you have super bees. Once you get two maxed out bees you can keep breeding them to farm their genes"]
+	quest.2E120B0CDC57A61C.title: "Strongest bees"
+	quest.2F7C301C66B9B15E.quest_desc: ["Feed the tremorzilla waste drums to tame it for a pet godzilla"]
 	quest.2F8C3DBFD5580733.quest_desc: ["Waystones are fast travel points throughout the map. They spawn randomly and in villages! You can also craft your own. They also work across dimensions."]
 	quest.2F8C3DBFD5580733.title: "Use a waystone"
 	quest.304BB3E347978368.quest_desc: ["Get started with iron's gems and jewelry by crafting these items. You can also find many difference pieces of jewelry by exploring!"]
 	quest.30BBBECFEC8246AF.quest_desc: ["Guidebook to Neo Vitae (blood magic)"]
+	quest.3107B8A95EDDD4B8.quest_desc: ["Use tachyon absorbers to siphon power from the blocks it eats, use at your own risk"]
 	quest.3159329DEFDCA4B8.quest_desc: ["The enchanting apparatus can create enchanted books and also create gear and items for ars"]
 	quest.31DE5C49F8710054.quest_desc: ["Sophisticated backpacks has many useful upgrades, all starting from the upgrade base!"]
 	quest.328ABACEA5D5EA75.quest_desc: ["Lets you easily farm mob heads"]
 	quest.32EC485BB57876BE.quest_desc: ["Pick up bees using bee cages, you will need lots of these!"]
+	quest.334D2DBE6A1C5110.quest_desc: ["The spelunkery table decodes ancient tablets you can use to locate new dangerous underground biomes."]
 	quest.33E307E98476FC64.quest_desc: ["Each stabilizer can hold 64 types of items, and 512k total items! Applying 6 of them gets you a total of 3 million items and 384 item types. Each further tier doubles!"]
 	quest.33E307E98476FC64.title: "Stabilizer Tier 1"
+	quest.37A37816BAC6D3FA.quest_desc: ["The foundry lets you create alloys for much cheaper!"]
 	quest.39DE53B1BDE21EB7.quest_desc: ["This mods quest book"]
 	quest.39E262CF4077AD7F.title: "First spellbook"
 	quest.3A5F33A6F25AD64D.quest_desc: ["If you are having trouble finding a meteor, craft a meteor compass!"]
 	quest.3A74E1EE0E2EBA03.quest_desc: ["Use a piston to squash a bee on top of the bottler to get its genes. "]
+	quest.3D966DCEECBD82E6.quest_desc: ["Nickel is one of the basic ores in oritech. Gather lots of it! (And other metals)"]
+	quest.3E1BE866D821B38A.title: "Hazmat set"
 	quest.3FF358126AC608C1.quest_desc: ["Used to create scribe arrays"]
 	quest.40F88C73FD7DA053.quest_desc: ["These run your crafting jobs. More co processing units means more crafts at once"]
 	quest.40F88C73FD7DA053.title: "Crafting processors"
@@ -105,19 +147,30 @@
 	quest.4252DF3081FC5EF9.quest_desc: ["Store all your ritual materials in one bag"]
 	quest.426A9AC8750C746D.quest_desc: ["Combine glyphs into spells and put them on your spellbook!"]
 	quest.42E1DAD9303FF8E8.quest_desc: ["The molecular assembler can craft from crafting table, smithing table, and stonecutter recipes."]
+	quest.439299E06BEC83F1.quest_desc: ["Instant rituals"]
+	quest.442A0F5D98133AF2.quest_desc: ["Use to find the citadel"]
 	quest.44327B7A1C218A3A.title: "Wandering Magician Set"
 	quest.443796990541F1AA.quest_desc: ["Tier 3 has spell class focused armor. Each spell type comes with its own armor set and spellbook!"]
+	quest.445AA1FF7F15BDBE.quest_desc: ["Breathe underwater!"]
+	quest.44E00B613915F803.quest_desc: ["Use power cells to tame a netherite ministrosity"]
 	quest.4537B2A6D1655F7B.quest_desc: ["Very strong armor, can be upgraded into elemental specific armor!"]
 	quest.4537B2A6D1655F7B.title: "Wizard Set"
 	quest.45770DE87ED423B1.quest_desc: ["Fluix crystals are used to craft cables, put charged certus, redstone, and quartz together in water to create."]
+	quest.471870B6A918D26E.quest_desc: [""]
+	quest.471870B6A918D26E.title: "Primordial Tablet"
 	quest.476D8C6B7DA5C076.quest_desc: ["Use the occultism dictionary of spirits to draw your first circle and summon a foliot crusher! Now you understand the mod, good luck progressing! This page will have some useful items you can go for."]
 	quest.498C2F2CE007CEF8.quest_desc: ["Backpacks INSIDE of backpacks??"]
+	quest.4AC5CAF7AABD37CE.quest_desc: ["Using a warp stone lets you teleport to any of your waystones!"]
 	quest.4B5E103D4894B8A7.quest_desc: ["Growth accelerators make budding certuz quartz nodes grow faster. They also make your crops crow faster too!"]
+	quest.4B78DC6073DACC4D.quest_desc: ["The enderic laser uses power to shoot a laser. Use a target designator to tell it where to shoot. It can farm fluxite from budding amethyst, and power certain machines"]
+	quest.4CB2C35F04C952D0.quest_desc: ["With that its the basics of oritech completed, but theres a lot more to find!"]
 	quest.4D1E830152122DFD.quest_desc: ["The scribes table is required to learn glyphs"]
 	quest.4D4459704C533C22.quest_desc: ["Use the arcane anvil to apply your upgrades"]
+	quest.4D49C52E5A94E97B.title: "Abyssal Tablet"
 	quest.4D5CE2CDD11AD734.quest_desc: ["Wormholes let you interface from your storage system. Link them to your actuator and then you can push/pull items using the wormhole. "]
 	quest.4D5CE2CDD11AD734.title: "Wormholes"
 	quest.4D5FD07186B70A3F.quest_desc: ["Craft upgrade orbs to add even more stats to your armor and weapons! Maximum of 3 orbs can be applied per piece."]
+	quest.4E6A0A0C4FAA620D.quest_desc: ["Farms mob drops of resin encased mob on its feeding slab"]
 	quest.4E8F359CB2F8BD31.quest_desc: ["Use an inscriber with presses to craft circuits! Circuits are used to craft many AE2 items"]
 	quest.4E8F359CB2F8BD31.title: "Inscriber"
 	quest.4EA936CA0ABD29BA.quest_desc: ["Need more power? The energy acceptor takes power from other mods and powers your network"]
@@ -126,14 +179,20 @@
 	quest.4FB2FBFDEFDA6600.quest_desc: ["Generate starting power for AE2 using a charger and crank!"]
 	quest.4FB2FBFDEFDA6600.title: "Charging"
 	quest.503E2FA8C2027426.quest_desc: ["The dominion wand is used to route and link things together within ars!"]
+	quest.515573D82FFB49FD.quest_desc: ["Better power generation, with addon slots! But also requires lava. I would recommend finding a way to generate lava to make these work"]
+	quest.5259CEEE1FFFEA2A.quest_desc: [""]
+	quest.5259CEEE1FFFEA2A.title: "Magnetic Tablet"
+	quest.533B2E1274CE5862.quest_desc: ["Highly configurable arm for managing your factories better"]
 	quest.5373BDCFF80D549B.quest_desc: ["The ME drive holds your storage cells, and lets you interface with them. Once its connected to a crafting terminal you finally have your basic storage set up! From here, your next steps are finding out a way to get more processers, get better drives, and expand your network!"]
 	quest.54D2B30DB0F711B1.quest_desc: ["The cooking pot is used to cook all kinds of foods from farmer's delight. "]
 	quest.54F23AA0EA512528.quest_desc: ["This is the lowest tier storage cell. "]
 	quest.567EE7CD6FEE6E52.quest_desc: ["Craft your first chalk! Each new chalk unlocks more complex circles and more rituals!"]
 	quest.567EE7CD6FEE6E52.title: "First chalk"
+	quest.56AE76EB421B2EEC.quest_desc: ["Stores souls to use in an enchanter"]
 	quest.56FDD0E03995C5C6.quest_desc: ["Access your occultism storage from ANYWHERE using this device! Essentially a super backpack"]
 	quest.572CA74A9043AD62.quest_desc: ["You can obtain the AE2 guidebook when you break the mysterious cube in the meteor. It does a much better job explaining the mod. Also watch videos! AE2 provides storage, automation, and logistics."]
 	quest.572CA74A9043AD62.title: "Applied Energistics 2"
+	quest.573B394512833362.quest_desc: ["The sink acts as an infinite water source you can pipe out of, and take buckets from"]
 	quest.57E471A5AAFF3D4F.quest_desc: ["The stack upgrades are extremely strong, you will want to make these! They also stack multiplicitavely"]
 	quest.580BD33E35EF847B.quest_desc: ["The sentient sword is a sword which grows with you! Use it to harvest spiritus"]
 	quest.592744A3F81700CD.quest_desc: ["Processes comb blocks at a time, and doesn't make any byproducts!"]
@@ -145,34 +204,68 @@
 	quest.5A7B44806458AE5B.quest_desc: ["The mangrove hut contains an apothecarist, an NPC you can buy nature related items from! Also contains a cauldron for later steps. "]
 	quest.5BB92FAA6DA55BB0.quest_desc: ["If you hold the tilde key (`) you can use Ultimine! It lets you mine connecting blocks, and if you also hold shift you can scroll through different mining modes. It still uses tool durability and hunger up."]
 	quest.5BBF9A56F69FBD1C.quest_desc: ["Lets you perform different rituals!"]
-	quest.5D242A674CC2C48A.quest_desc: ["Apply your genes to a honey treat, feed it to a bee to apply the trait, and boom you have super bees. Once you get two maxed out bees you can keep breeding them to farm their genes"]
-	quest.5D242A674CC2C48A.title: "Strongest bees"
+	quest.5CCD067DDFD2AB40.title: "Find the candy cavity"
+	quest.5D1B15CA2877E17B.quest_desc: ["Infinite materials"]
+	quest.5D221427610278DB.title: "Defeat Tyros"
+	quest.5D4A9E16EDFB10BC.quest_desc: ["Copycat items can be replaced with any textures by placing them with the texture you want in your offhand, or applying after placing. Very useful for designing, and there are tons of different copycat itmes"]
+	quest.5D5580BA248E6234.quest_desc: ["Create is a huge mod with a ton of features that I can't explain it all here, but luckily create has a great built in tutorial! When looking at items in jei, hold W to view a preview of how the machine works and its uses! Here is a basic line of andesite tier. Have fun!"]
 	quest.5DFB6AE6A32D9523.quest_desc: ["Scrolls can be found throughout the game, go explore!"]
 	quest.5DFB6AE6A32D9523.title: "Find a scroll"
 	quest.5FD24539D25B73F1.quest_desc: ["Use this to clean up your chalk!"]
+	quest.6066C01EF582437F.quest_desc: ["The plug slots on oritech machines are for addons. Addons modify your machines in different ways. The speed addon makes your machine run faster and use more energy. You should be using these, theres tons of addons!"]
+	quest.60B8DF4EC87523F5.quest_desc: ["Occultism lets you cheaply repair tools and armor"]
+	quest.611AB9DAA1A0E8F2.quest_desc: ["Acts exactly like a normal addon extender, and increases your machine's energy capacity!"]
+	quest.6165B6B0EBC6C106.quest_desc: ["Flight? Count me in "]
+	quest.61DD7D9AFB4186CF.quest_desc: ["Build a cannon!"]
+	quest.621F10F249CB757E.title: "Slay the Dead King"
 	quest.6272F091C2385314.quest_desc: ["Stack upgrades increase the maximum stack size within your backpack, multiplying the amount of items it can hold. VERY USEFUL!"]
 	quest.62C065BA8E23DC28.quest_desc: ["The ME controller allows many more channels to be transmitted. By default, only 8 can go through a cable. Putting a dense cable on a controller allows 32 to be transfered through it!"]
 	quest.63B699297CF25170.quest_desc: ["Craft your own scrolls using ink!"]
+	quest.6420A17C8BD8F1AE.quest_desc: ["Infinite chalk"]
+	quest.6420A17C8BD8F1AE.title: "Top tier chalk"
+	quest.6438C5B668BB0D72.quest_desc: ["Drygmys let you farm mob drops from jarred mobs, very useful!"]
 	quest.6447D7D6F7B92773.quest_desc: ["Lets you automatically eat food from your backpack!"]
+	quest.64FAC08D0FEC7623.title: "Find the forlorn hollows"
 	quest.65CB28DC526C67FC.quest_desc: ["Used to make sentient armor"]
+	quest.663160D04727411E.title: "Find the ancient factory"
+	quest.66D20A3A6FD65022.quest_desc: ["Use to locate the soul forge"]
+	quest.687E2420C00430BA.title: "Kill the Netherite Monstrosity"
 	quest.6A02421AC091EF9F.quest_desc: ["Sourcelinks generate source and input to nearby source jars!"]
 	quest.6A02421AC091EF9F.title: "Sourcelinks"
+	quest.6A173B7DC0BC0040.title: "Defeat Scylla"
 	quest.6B178CCC259E0A70.quest_desc: ["Crafting grid in my backpack? SIGN ME UP"]
 	quest.6CC257192FB7B815.quest_desc: ["With completing all these, you officially know everything you need about productive bees. From here, just keep making more bees depending on what you need!"]
+	quest.6CD12040B2192BFA.quest_desc: ["Increase your range"]
+	quest.6DDEA1F87903D8E2.quest_desc: ["All oritech machines require power. The basic generator burns coal, and powers machines next to it."]
+	quest.70BE5B1066E6B16D.title: "Candy Tablet"
 	quest.70D8233ABF5E3E84.quest_desc: ["Occultism has a built in storage solution. Its extremely useful as an all in one solution thats fairly cheap and can last you through endgame!"]
+	quest.713C965BD833DF0B.title: "Toxic Tablet"
 	quest.7291E86DE6D59001.quest_desc: ["Craft a book of foliot with your dictionary to bind a spirit to it"]
+	quest.7345B13D9C0C80D7.quest_desc: ["Use to find the factory"]
 	quest.7352AA515679AF02.quest_desc: ["The mountain tower is the ice version of the pyromancer tower, containing a cryomancer NPC and lots of ice spells."]
 	quest.7352AA515679AF02.title: "Find Mountain Tower"
+	quest.74286B329C3B2B87.title: "Find the toxic caves"
 	quest.74452EFD126326E8.quest_desc: ["The centrifuge turns your combs into usable items. Productive bees boils down to using JEI to find a bee you want, and breeding/crafting up to it and sticking it in a beehive. Theres lots of upgrades you can make, and lots of bees to produce almost every item you could want."]
 	quest.753C893DB2DE38A2.quest_desc: ["Get started with occultism by crafting the dictionary of spirits. You can get demon's dream seeds by breaking grass. "]
 	quest.7586524C19B82AEB.quest_desc: ["Put items in a feeding slab in front of your advanced beehive (one block below). This will let the bees feed off it, and you can put multiple items in one slab."]
-	quest.765E6763E9CCAF10.quest_desc: ["The ultimate endgame resource. Only the most BS of crafters can obtain this after 5 stages of the most difficult achievements, will you? IN DEVELOPMENT"]
+	quest.78BFFCB1E9B83355.quest_desc: ["Point enderic lasers at the atomic forge to power it, enabling more crafts!"]
+	quest.7910668623AD2DA2.quest_desc: ["Chain conveyors are used for transporting packages and stress in a fashionable way"]
 	quest.79FB96CA5EE74A3D.quest_desc: ["Centrifuge that takes power and runs faster!"]
+	quest.7A4482E538C28763.title: "Find the primordial caves"
 	quest.7B0ED8379A3B1C9E.quest_desc: ["Allows your backpack to suck in items"]
+	quest.7C0593FE0850BBB6.quest_desc: ["This pack has create aeronautics, create offroad, and create big cannons. This this means you can build literal planes and cars and tanks etc. I can't explain how any of this works myself so do your research and build some cool stuff"]
+	quest.7CB4C2D6700094CF.title: "Locate Frosted Prison"
+	quest.7DA69B714F21E2D0.quest_desc: ["Powerful logistic nodes"]
+	quest.7EB3FCF001380002.quest_desc: ["Energy pipes let you move energy around"]
 	quest.7EB9F3FE465E03DB.quest_desc: ["The pyromancer tower has a pyromancer NPC that you can buy fire related spells/gear from. Also contains lots of loot!"]
+	task.01481D7CBE9445BD.title: "Defeat Ignis"
+	task.0212630A4F31C029.title: "Slay Maledictus"
+	task.02E00A57092A43A8.title: "Stabilized storage actuator"
 	task.03DD303A29655FBB.title: "Storage Base"
 	task.058911FDB7C16F03.title: "Bees!"
+	task.0618CD6450C67C35.title: "Acropolis"
 	task.094B9901C3C6BCEF.title: "Any #sophisticatedstorage:all_storage"
+	task.0A26DB57A7A0DC9C.title: "Witness a black hole"
 	task.0DE9DD4118298B75.title: "Find Mangrove Hut"
 	task.12D52911B5C9EE0F.title: "Find Pyromancer Tower"
 	task.1782A0AA9A4CB783.title: "Tier 2"
@@ -181,22 +274,29 @@
 	task.208CFE9A9EAF50DF.title: "Tier 3"
 	task.22903EFC927A93B3.title: "Tier 3"
 	task.2B57EF927329C498.title: "Get the scriptura vitae"
+	task.2C16ED9E1652646C.title: "Basics Done!"
 	task.2D138602177B46F8.title: "Any #productivebees:advanced_beehives"
 	task.2DE49937DFB79892.title: "Find Evoker Fort"
+	task.315FA80B30FB767B.title: "Locate cursed pyramid"
 	task.3C4FDFB5D56C3287.title: "Enter the demon realm"
-	task.41024A15EF63044E.title: "Coming soon"
+	task.3F701E748EBB9D6F.title: "Defeat Ender Guardian"
 	task.4645B9FD9C4B4CD0.title: "Get the occultism guide book!"
 	task.46A11C17AC73AC19.title: "Autocrafting"
 	task.4A77F893D7C6E597.title: "First ritual"
+	task.4B7C05F3122824A2.title: "Locate Burning Arena"
 	task.4DC425BF14AE7737.title: "Get the ars magica quest book to start!"
+	task.506D119CD7C2B9A2.title: "Find Sunken City"
+	task.524ED6047076ACB8.title: "Slay the dead king"
+	task.561B0145CF540DEE.title: "Locate Ruined Citadel"
 	task.570FEE68D72D2DF7.title: "Ritual bowls"
 	task.576F70367157F3FD.title: "Any #productivebees:expansion_boxes"
+	task.5D766177E983DA18.title: "Slay the Ancient Remnant"
 	task.5EF9130A3B7772CC.title: "Wormhole"
-	task.62ACE9ABE5819BEB.title: "Super Poopium"
 	task.66CDDA7D70B0C8A1.title: "Any #sophisticatedstorage:base_tier_wooden_storage"
 	task.67624B4DEDC26060.title: "JEI"
 	task.68BFD476804F3E0F.title: "Tier 1"
 	task.69742C8F978E1826.title: "Any crafting storage"
+	task.69ADB54DB6C2A84C.title: "Slay the Leviathan"
 	task.6BBA8D05A2AA4DFE.title: "Tier 1"
 	task.6D3AFFFEB8D87131.title: "Intro"
 	task.75A0E265D451E57F.title: "Tier 2"

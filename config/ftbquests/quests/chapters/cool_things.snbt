@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cool_things"
+	group: "6FA16E0457753DB1"
+	icon: {
+		id: "create:schematicannon"
+	}
+	id: "49BB390E73042D1D"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "573B394512833362"
+			tasks: [{
+				id: "2C44537747743B69"
+				item: { count: 1, id: "cookingforblockheads:sink" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "242F4C1A8E85807B"
+			tasks: [{
+				id: "66E77E44791441F0"
+				item: { count: 1, id: "occultism:soul_gem" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "23B5AFA4550B53D8"
+			tasks: [{
+				id: "15F838B5FA884771"
+				item: { count: 1, id: "create:schematicannon" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			id: "4AC5CAF7AABD37CE"
+			tasks: [{
+				id: "10915C52B139ED64"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "6438C5B668BB0D72"
+			tasks: [{
+				id: "0C5C9B71840A6E81"
+				item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			id: "6165B6B0EBC6C106"
+			tasks: [{
+				id: "28D2B62B3E67F74F"
+				item: { count: 1, id: "oritech:jetpack" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "1760724F9E626D3A"
+			tasks: [{
+				id: "5CB85B7F9436832D"
+				item: { count: 1, id: "quark:pickarang" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "445AA1FF7F15BDBE"
+			tasks: [{
+				id: "20E4CD7F66303BB6"
+				item: { count: 1, id: "create:copper_diving_helmet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "6CD12040B2192BFA"
+			tasks: [{
+				id: "576D09C6D0AB7832"
+				item: { count: 1, id: "create:extendo_grip" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			id: "288040AC01DB9751"
+			tasks: [{
+				id: "220A6227D3C1479D"
+				item: { count: 1, id: "oritech:transparent_item_pipe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "60B8DF4EC87523F5"
+			tasks: [{
+				id: "2ED01E3016D8BFE0"
+				item: { count: 1, id: "occultism:ritual_dummy/repair_tools" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "0FFFF63C0F48E4D9"
+			tasks: [{
+				id: "5720AE3C7264BB84"
+				item: { count: 1, id: "chunkloaders:basic_chunk_loader" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "2562B3393143E209"
+			tasks: [{
+				id: "2A2EFA48C1EF73D9"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "2A6FDD5A61BE3FF5"
+			tasks: [{
+				id: "011BFCE2A0E312D6"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "5D4A9E16EDFB10BC"
+			tasks: [{
+				id: "2A83FA7B84C7B6EA"
+				item: { count: 1, id: "copycats:copycat_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+	]
+}

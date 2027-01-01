@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "productive_bees"
 	group: "6FA16E0457753DB1"
+	hide_quest_until_deps_complete: true
 	icon: {
 		id: "productivebees:advanced_oak_beehive"
 	}
@@ -12,6 +13,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["32EC485BB57876BE"]
 			id: "17FF9E33ECAC0006"
 			tasks: [{
 				id: "2D138602177B46F8"
@@ -22,6 +24,7 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["17FF9E33ECAC0006"]
 			id: "7586524C19B82AEB"
 			tasks: [{
 				id: "58DF3544F3E7E98F"
@@ -42,6 +45,7 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["32EC485BB57876BE"]
 			id: "19DAF11C0EE08D05"
 			tasks: [{
 				id: "10825B3000BA25FB"
@@ -68,6 +72,7 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["32EC485BB57876BE"]
 			id: "15C664E62312962E"
 			tasks: [{
 				id: "1AFDDD1818E505DD"
@@ -85,20 +90,22 @@
 				item: { count: 1, id: "productivebees:gene_indexer" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 2.0d
 			y: 2.0d
 		}
 		{
+			dependencies: ["32EC485BB57876BE"]
 			id: "3A74E1EE0E2EBA03"
 			tasks: [{
 				id: "13F24016D68876E9"
 				item: { count: 1, id: "productivebees:bottler" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.5d
 			y: 2.0d
 		}
 		{
+			dependencies: ["17FF9E33ECAC0006"]
 			id: "10023E9E8736D803"
 			tasks: [{
 				id: "576F70367157F3FD"
@@ -129,39 +136,6 @@
 			}]
 			x: 2.0d
 			y: 0.5d
-		}
-		{
-			dependencies: ["4F38FACD99C7CD33"]
-			id: "5D242A674CC2C48A"
-			tasks: [
-				{
-					id: "38858C44FAE76C82"
-					item: { components: { "productivebees:gene_group": { attribute: "productivity", purity: 100, value: "productivity.very_high" } }, count: 1, id: "productivebees:gene" }
-					type: "item"
-				}
-				{
-					id: "3CE890E46663E03F"
-					item: { components: { "productivebees:gene_group": { attribute: "weather_tolerance", purity: 100, value: "weather_tolerance.any" } }, count: 1, id: "productivebees:gene" }
-					type: "item"
-				}
-				{
-					id: "499B2AE04A4C9F4C"
-					item: { components: { "productivebees:gene_group": { attribute: "behavior", purity: 100, value: "behavior.metaturnal" } }, count: 1, id: "productivebees:gene" }
-					type: "item"
-				}
-				{
-					id: "6C2EEC4AEFCA2E4D"
-					item: { components: { "productivebees:gene_group": { attribute: "endurance", purity: 100, value: "endurance.strong" } }, count: 1, id: "productivebees:gene" }
-					type: "item"
-				}
-				{
-					id: "43325CB871730DCB"
-					item: { components: { "productivebees:gene_group": { attribute: "temper", purity: 100, value: "temper.passive" } }, count: 1, id: "productivebees:gene" }
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -211,10 +185,10 @@
 		}
 		{
 			dependencies: [
-				"5D242A674CC2C48A"
 				"74452EFD126326E8"
 				"18EC4377984AF0F4"
 				"11B5BC1EBB34A508"
+				"4F38FACD99C7CD33"
 			]
 			id: "6CC257192FB7B815"
 			tasks: [{

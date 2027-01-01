@@ -1,0 +1,178 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "6FA16E0457753DB1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "create:wrench"
+	}
+	id: "2581771D46AD3941"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D5580BA248E6234"
+			tasks: [{
+				id: "6E75AE6A1C6D5AC4"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E0F4320D8A97E07"
+				"3E7721050DA1BC76"
+			]
+			id: "458676A91E238BB6"
+			tasks: [{
+				id: "46ABEF31851CEE9E"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D5580BA248E6234"]
+			id: "001CF9C8EE337D7E"
+			tasks: [{
+				id: "002991213292FFA7"
+				item: { count: 1, id: "create:shaft" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["001CF9C8EE337D7E"]
+			id: "229944272AFBD267"
+			tasks: [{
+				id: "7E1502DA047288CA"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["229944272AFBD267"]
+			id: "1920AA9267CA917A"
+			tasks: [{
+				id: "270650F99E8B35C9"
+				item: { count: 1, id: "create:large_water_wheel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7E0F4320D8A97E07"]
+			id: "39FDF266D121A463"
+			tasks: [{
+				id: "6A32B03868FD7C97"
+				item: { count: 1, id: "create:large_cogwheel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["001CF9C8EE337D7E"]
+			id: "7E0F4320D8A97E07"
+			tasks: [{
+				id: "51D065B6CA132BF4"
+				item: { count: 1, id: "create:cogwheel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"642DBD9F3016C11E"
+				"6F426BD20F46462F"
+			]
+			id: "1A662DFA814EBD13"
+			tasks: [{
+				id: "5DABB9616584931C"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3E7721050DA1BC76"
+				"195C5D62F4A345E0"
+			]
+			id: "642DBD9F3016C11E"
+			tasks: [{
+				id: "35CC87F7A20F0F4B"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D5580BA248E6234"]
+			id: "3E7721050DA1BC76"
+			tasks: [{
+				id: "35A0572EE64451A0"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D5580BA248E6234"]
+			id: "195C5D62F4A345E0"
+			tasks: [{
+				id: "6684C4C973B820A8"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D5580BA248E6234"]
+			id: "6F426BD20F46462F"
+			tasks: [{
+				id: "0FE75076E275D163"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3E7721050DA1BC76"]
+			id: "23BF3F1EE4DF2D75"
+			tasks: [{
+				id: "6FE9DFF8921DE977"
+				item: { count: 1, id: "create:encased_chain_drive" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["642DBD9F3016C11E"]
+			id: "6F282C736AB468B2"
+			tasks: [{
+				id: "646071900C6104C2"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+	]
+}
