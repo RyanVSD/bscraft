@@ -18,11 +18,11 @@ hash = "01c9a8a05350cea935c5c7d3d0a60b525fae34d54e50be6360eb82c99773b0bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "6bfb7b4dd14eaf1db8691cacf3e86fb5579871b938d117c1b82c120c8fb03715"
+hash = "5220c44857dd45b79fdda8fe3c092ca833f12c85dcaf4c92c431c93921caf3ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "f6daf8b9010545e42f5b4c6830fc598d9732c8a0a95cfd2e6beae6ba07f0248a"
+hash = "c427e0f63713947879ca50b1089c6b4f92018b765eb95c87aa3c766ca579c2ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bscraft.snbt"
@@ -30,7 +30,15 @@ hash = "43676e5489c8ab0d16865a78b2ca3feab2bd2fc33d5f86af74f5147456296693"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coming_soon.snbt"
-hash = "e91660d29618a303855463d35450fc218580c48418242496166808a01bacb838"
+hash = "63afd89cd984e00e54b078d579df27559f8d685500fb2de809f40d0c31616d89"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cool_things.snbt"
+hash = "e3b3bc0fc2bfa6381d261abdefc53a2efff4f3195b3647ab0089463d657cc98e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "1f5ba29e963b3112b2b470f3dd234938f35196a956ee1e5c650a2ea3fb113ee3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_gems_and_jewelry.snbt"
@@ -46,35 +54,19 @@ hash = "4910d178de9e7d941f2d8c48a6e269308e5de9e0da50782a9fff2fbfc1128903"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/neo_vitae.snbt"
-hash = "50a6d8e6a78abef984c88d4a5a3a38a1a267a33d7e4b1aef3bbb5548c202067d"
+hash = "0d2be57391be9a6183da1d9cededdc72528b9d06c5b721792b7b8c9ddcd92ece"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "43c8dada8674ee7d9471b532abe5c3d8c938628c5493a2b671a0b77e63406329"
+hash = "bc384f960e2a632c976098dac74efabdd5dcd1fd67c85234ea25915d30c6ff80"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/oritech.snbt"
+hash = "5baead8b98d306d5c915a5f715a895889d7bf4751d99c9112d042416a7261264"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_bees.snbt"
-hash = "67157691263a5b17cae88bf3a8e4cd37dc840ffcfd1285ec72a6e4341b7bf0b6"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/stage_1.snbt"
-hash = "9ecb16328093a11ad306667902f828b1374957b9820219294e566534efd60010"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/stage_2.snbt"
-hash = "47964aa6d02089ce71624e3a424e49afb6556d14803ca1fd4fbf038a2fc8dfb9"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/stage_3.snbt"
-hash = "b0d890ad1ee1560790de94ad13910fdeb9b81275578ad7164a37030dd352d34d"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/stage_4.snbt"
-hash = "f5163a061040bcb291f055feeaac111c643302513b2cbce029c7345c4cb4ba16"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/stage_5.snbt"
-hash = "99e13659131b4d85aea9d86434b0b88f150a82255d263173e1a0799cea6af2db"
+hash = "3086630b6095226fc2fbf1f631fe16195754581283286a1ed33829ebd1e6d401"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
@@ -90,7 +82,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "377b5e71e6e36988b6b65613de5e3e629bc8537731ac50de5e3442d0926456a6"
+hash = "dba1e2b8de9c221dac80eb612360798e490337a75e1c568ccea5ae6be4b2cf92"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
@@ -102,7 +94,7 @@ hash = "fdfb72f83391355ad5676a4f78449a8a9a7edbac1b159fcd22f6af418409884a"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "0f652b2079058db5dea57ee8fda68b70a69dc518a3391f72df55711cc58cfb75"
+hash = "ff4cb525d910b098865bba22a2227f4dc371cbe54d6e2cbdeb68d80ae2bee9e0"
 
 [[files]]
 file = "config/sparsestructures.json5"
@@ -275,6 +267,10 @@ hash = "fcb9b0e339ea3559aa303c7762dfd3962cd8325233c0d5cad057897cab824c36"
 [[files]]
 file = "kubejs/server_scripts/remove_glitched_hives.js"
 hash = "96b6c001ee7c64667505273ebb28060d936756a8391b388db06e6a12e6b774ec"
+
+[[files]]
+file = "kubejs/server_scripts/remove_oritech_recipes.js"
+hash = "82d36d6db274546cef7879154d85c2562862a9cd4c6b1b1104d3014de148963c"
 
 [[files]]
 file = "kubejs/server_scripts/silver_unify.js"
