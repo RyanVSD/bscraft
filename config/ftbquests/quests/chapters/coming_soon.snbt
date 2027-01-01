@@ -3,20 +3,70 @@
 	default_quest_shape: ""
 	filename: "coming_soon"
 	group: "5A451015238AF7B4"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "oritech:black_hole_block"
+	}
 	id: "2EA5D74F88732E75"
-	images: [ ]
+	images: [
+		{
+			height: 1.0d
+			id: "4FA232B522FD521F"
+			image: "occultism:block/spirit_fire_0"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			id: "6E3A03C744B60516"
+			image: "minecraft:item/enchanted_book"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			height: 6.388888888888889d
+			id: "591465EFB98E5597"
+			image: "alexscaves:textures/gui/book/primordial_chapter.png"
+			rotation: 0.0d
+			width: 6.388888888888889d
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			height: 4.846153846153846d
+			id: "67C925F69CB77840"
+			image: "ftblibrary:textures/faces/iceandfire/fire_dragon.png"
+			rotation: 0.0d
+			width: 4.846153846153846d
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			height: 2.717948717948718d
+			id: "6FE45F22CAEDB9B2"
+			image: "productivebees:item/all_bees"
+			rotation: 0.0d
+			width: 2.717948717948718d
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			height: 2.9871794871794872d
+			id: "1A7C474B3C258006"
+			image: "oritech:textures/gui/augment/hpboostultra.png"
+			rotation: 0.0d
+			width: 2.9871794871794872d
+			x: 3.0d
+			y: -4.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
-		{
-			id: "525ACC09955148B5"
-			tasks: [{
-				id: "41024A15EF63044E"
-				type: "checkmark"
-			}]
-			x: 0.5d
-			y: -2.0d
-		}
 		{
 			dependencies: ["41F2620CE97A8184"]
 			id: "7F236174F0478B3F"
@@ -25,19 +75,18 @@
 				item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -2.0d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["525ACC09955148B5"]
 			id: "41F2620CE97A8184"
 			tasks: [{
 				id: "318E1D92E2AF6B0E"
 				item: { count: 1, id: "irons_spellbooks:ancient_knowledge_fragment" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -2.0d
+			x: 6.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7F236174F0478B3F"]
@@ -47,14 +96,11 @@
 				item: { components: { "ftbfiltersystem:filter": "or(component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:pocket_dimension\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:eldritch_blast\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:telekinesis\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:planar_sight\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:sonic_boom\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:sculk_tentacles\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}})component(fuzzy:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:abyssal_shroud\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -2.0d
+			x: 8.5d
+			y: -2.5d
 		}
 		{
-			dependencies: [
-				"0AB56BC99E426FCD"
-				"1A9B1673581AB19C"
-			]
+			dependencies: ["1A9B1673581AB19C"]
 			id: "0771C19679734A6A"
 			tasks: [{
 				id: "28D8A4FC61A65C2D"
@@ -149,10 +195,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"0AB56BC99E426FCD"
-				"442A0F5D98133AF2"
-			]
+			dependencies: ["442A0F5D98133AF2"]
 			id: "10998647151967B0"
 			tasks: [{
 				id: "5A74E21959C3DA4F"
@@ -203,20 +246,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["525ACC09955148B5"]
-			id: "0AB56BC99E426FCD"
-			tasks: [{
-				id: "220601485646FE88"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"0AB56BC99E426FCD"
-				"66D20A3A6FD65022"
-			]
+			dependencies: ["66D20A3A6FD65022"]
 			id: "0FF479D2FAAD358C"
 			tasks: [{
 				id: "533098B25EB59024"
@@ -254,7 +284,6 @@
 		}
 		{
 			id: "66D20A3A6FD65022"
-			optional: true
 			tasks: [{
 				id: "65C4AD3B1AE3A02F"
 				item: { count: 1, id: "cataclysm:monstrous_eye" }
@@ -286,10 +315,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: [
-				"0AB56BC99E426FCD"
-				"7345B13D9C0C80D7"
-			]
+			dependencies: ["7345B13D9C0C80D7"]
 			id: "663160D04727411E"
 			tasks: [{
 				id: "3FB57CB4FDFBA6C4"
@@ -316,7 +342,6 @@
 		}
 		{
 			id: "7345B13D9C0C80D7"
-			optional: true
 			tasks: [{
 				id: "41C17CA35DCD54C5"
 				item: { count: 1, id: "cataclysm:mech_eye" }
@@ -371,7 +396,6 @@
 		}
 		{
 			id: "1A9B1673581AB19C"
-			optional: true
 			tasks: [{
 				id: "51E5912D451ECD76"
 				item: { count: 1, id: "irons_spellbooks:wayward_compass" }
@@ -463,7 +487,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["760036E52EF3BBAA"]
 			id: "1BD27326E0A700A5"
 			tasks: [{
 				id: "3100BAAA687BA741"
@@ -471,10 +494,9 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: -7.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["760036E52EF3BBAA"]
 			id: "0034E8C3A2EE85D0"
 			tasks: [{
 				id: "530DECC5706D336C"
@@ -535,7 +557,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["760036E52EF3BBAA"]
 			id: "39F7EC8591F2759D"
 			tasks: [{
 				id: "326096F2906F2700"
@@ -546,7 +567,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["760036E52EF3BBAA"]
 			icon: {
 				id: "oritech:reactor_controller"
 			}
@@ -593,22 +613,20 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -7.0d
+			x: 4.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["760036E52EF3BBAA"]
 			id: "08D20B334574778F"
 			tasks: [{
 				id: "3924178D975E28F4"
 				item: { count: 1, id: "oritech:portable_laser" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -7.0d
+			x: 4.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["72B975EB04401025"]
 			id: "058315D7C86A2734"
 			tasks: [{
 				id: "1C0CED5C0C31268F"
@@ -630,25 +648,6 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["525ACC09955148B5"]
-			id: "72B975EB04401025"
-			tasks: [{
-				id: "171F7F1973798671"
-				type: "checkmark"
-			}]
-			x: -2.0d
-			y: -7.0d
-		}
-		{
-			id: "760036E52EF3BBAA"
-			tasks: [{
-				id: "39399FCF4F6806B7"
-				type: "checkmark"
-			}]
-			x: 3.0d
-			y: -5.5d
-		}
-		{
 			dependencies: ["058315D7C86A2734"]
 			id: "18E6232A945D7F59"
 			tasks: [{
@@ -660,7 +659,6 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["72B975EB04401025"]
 			id: "56AE76EB421B2EEC"
 			tasks: [{
 				id: "2104D8B3FAD3C250"
@@ -691,6 +689,1458 @@
 			}]
 			x: -1.0d
 			y: -9.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "7C0593FE0850BBB6"
+			tasks: [{
+				id: "16FE183AD14E26AC"
+				item: { count: 1, id: "aeronautics:smart_propeller" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "0B811F4C3C797EA8"
+			tasks: [{
+				id: "750133FC4A101201"
+				item: { count: 1, id: "create:railway_casing" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 7.0d
+		}
+		{
+			id: "5259CEEE1FFFEA2A"
+			tasks: [{
+				id: "0914C8E3040A8FC1"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:magnetic_caves" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "334D2DBE6A1C5110"
+			tasks: [{
+				id: "636331EC4763D947"
+				item: { count: 1, id: "alexscaves:spelunkery_table" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "471870B6A918D26E"
+			tasks: [{
+				id: "61B6DCDB550A769D"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:primordial_caves" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "713C965BD833DF0B"
+			tasks: [{
+				id: "16A2DA3C96977190"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:toxic_caves" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "4D49C52E5A94E97B"
+			tasks: [{
+				id: "2AE5B81710082A50"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:abyssal_chasm" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "29004F215F100FDD"
+			tasks: [{
+				id: "15BA43CFBE1151AF"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:forlorn_hollows" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			id: "70BE5B1066E6B16D"
+			tasks: [{
+				id: "282A38E40DEB0FE5"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:candy_cavity" } }, count: 1, id: "alexscaves:cave_tablet" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5259CEEE1FFFEA2A"
+				"334D2DBE6A1C5110"
+			]
+			id: "639E45A4BE7B46E5"
+			tasks: [{
+				id: "0528B939EDB99CC7"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:magnetic_caves" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"471870B6A918D26E"
+				"334D2DBE6A1C5110"
+			]
+			id: "5D486518A501ACAB"
+			tasks: [{
+				id: "2B402163154E6C80"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:primordial_caves" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"713C965BD833DF0B"
+				"334D2DBE6A1C5110"
+			]
+			id: "557031F8DD20FA40"
+			tasks: [{
+				id: "5404E941F05202BB"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:toxic_caves" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4D49C52E5A94E97B"
+				"334D2DBE6A1C5110"
+			]
+			id: "26099E37E9B714C7"
+			tasks: [{
+				id: "5C9A711112733F3C"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:abyssal_chasm" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"29004F215F100FDD"
+				"334D2DBE6A1C5110"
+			]
+			id: "491EE30DA703CE5B"
+			tasks: [{
+				id: "3EE888B0E5459D1F"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:forlorn_hollows" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"70BE5B1066E6B16D"
+				"334D2DBE6A1C5110"
+			]
+			id: "22926E6B086D74EA"
+			tasks: [{
+				id: "2A61E38A9B475138"
+				item: { components: { "minecraft:custom_data": { CaveBiome: "alexscaves:candy_cavity" } }, count: 1, id: "alexscaves:cave_codex" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["639E45A4BE7B46E5"]
+			id: "05404D1E69416AE8"
+			tasks: [{
+				biome: "alexscaves:magnetic_caves"
+				icon: {
+					id: "alexscaves:scarlet_magnet"
+				}
+				id: "26C70FE472168CD1"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D486518A501ACAB"]
+			id: "7A4482E538C28763"
+			tasks: [{
+				biome: "alexscaves:primordial_caves"
+				icon: {
+					id: "alexscaves:primitive_club"
+				}
+				id: "12FB1F8D475A43D8"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["557031F8DD20FA40"]
+			id: "74286B329C3B2B87"
+			tasks: [{
+				biome: "alexscaves:toxic_caves"
+				icon: {
+					id: "alexscaves:nuclear_bomb"
+				}
+				id: "24B9699DCFB3CC51"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["491EE30DA703CE5B"]
+			id: "64FAC08D0FEC7623"
+			tasks: [{
+				biome: "alexscaves:forlorn_hollows"
+				icon: {
+					id: "alexscaves:desolate_dagger"
+				}
+				id: "60036A7F8FCEAB23"
+				type: "biome"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26099E37E9B714C7"]
+			id: "11D754AEDC20B49C"
+			tasks: [{
+				biome: "alexscaves:abyssal_chasm"
+				icon: {
+					id: "alexscaves:gazing_pearl"
+				}
+				id: "72C8ABE7FC9B87E7"
+				type: "biome"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["22926E6B086D74EA"]
+			id: "5CCD067DDFD2AB40"
+			tasks: [{
+				biome: "alexscaves:candy_cavity"
+				icon: {
+					id: "alexscaves:candy_cane"
+				}
+				id: "17A4F221E6628185"
+				type: "biome"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "occultism:chalk_void"
+			}
+			id: "6420A17C8BD8F1AE"
+			tasks: [
+				{
+					id: "31DF49C269E59BAB"
+					item: { count: 1, id: "occultism:chalk_rainbow" }
+					type: "item"
+				}
+				{
+					id: "45663F7AFABFCE8A"
+					item: { count: 1, id: "occultism:chalk_void" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["64FAC08D0FEC7623"]
+			id: "5F78148B3810E1C8"
+			tasks: [{
+				id: "4FAEA7B4EAB82AFC"
+				item: { count: 1, id: "alexscaves:desolate_dagger" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["64FAC08D0FEC7623"]
+			id: "41B7CEFC3DA05B86"
+			tasks: [{
+				id: "023F49A5B8D1A4A1"
+				item: { count: 1, id: "alexscaves:dreadbow" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["64FAC08D0FEC7623"]
+			icon: {
+				id: "alexscaves:hood_of_darkness"
+			}
+			id: "7B6813251CB88F9B"
+			tasks: [
+				{
+					id: "2921141CBBF657DD"
+					item: { count: 1, id: "alexscaves:hood_of_darkness" }
+					type: "item"
+				}
+				{
+					id: "0252D20F38660F65"
+					item: { count: 1, id: "alexscaves:cloak_of_darkness" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["64FAC08D0FEC7623"]
+			id: "16AF1E980880B244"
+			tasks: [{
+				id: "08A1DFF726BC69F1"
+				item: { count: 1, id: "alexscaves:totem_of_possession" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["74286B329C3B2B87"]
+			id: "233A047823FD4757"
+			tasks: [{
+				id: "7E5D3087B28FB99B"
+				item: { count: 1, id: "alexscaves:uranium" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["74286B329C3B2B87"]
+			id: "56BB1FBC4610D5FB"
+			tasks: [{
+				id: "710FE7A6EF498930"
+				item: { count: 1, id: "alexscaves:raygun" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["74286B329C3B2B87"]
+			icon: {
+				id: "alexscaves:hazmat_mask"
+			}
+			id: "3E1BE866D821B38A"
+			tasks: [
+				{
+					id: "4CF80632F3298806"
+					item: { count: 1, id: "alexscaves:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "7B0B2649F7D39E2E"
+					item: { count: 1, id: "alexscaves:hazmat_chestplate" }
+					type: "item"
+				}
+				{
+					id: "12C2F851421A7CA8"
+					item: { count: 1, id: "alexscaves:hazmat_leggings" }
+					type: "item"
+				}
+				{
+					id: "0E2B5102485CE3AA"
+					item: { count: 1, id: "alexscaves:hazmat_boots" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["74286B329C3B2B87"]
+			id: "0CAC1B48606196E2"
+			tasks: [{
+				id: "71D8217AD729942E"
+				item: { count: 1, id: "alexscaves:green_soylent" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["11D754AEDC20B49C"]
+			id: "61A73F7D5EEB7D1C"
+			tasks: [{
+				id: "5882A913C6566278"
+				item: { count: 1, id: "alexscaves:submarine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["11D754AEDC20B49C"]
+			id: "1625137617BED8CD"
+			tasks: [{
+				id: "166C0E5FF3074516"
+				item: { count: 1, id: "alexscaves:sea_staff" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["11D754AEDC20B49C"]
+			icon: {
+				id: "alexscaves:diving_helmet"
+			}
+			id: "25E38666CD48A734"
+			tasks: [
+				{
+					id: "3CAB802C7B9D22F2"
+					item: { count: 1, id: "alexscaves:diving_helmet" }
+					type: "item"
+				}
+				{
+					id: "14B5D757D81B3C89"
+					item: { count: 1, id: "alexscaves:diving_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3404884E67C511E3"
+					item: { count: 1, id: "alexscaves:diving_leggings" }
+					type: "item"
+				}
+				{
+					id: "5A288537A781DDF5"
+					item: { count: 1, id: "alexscaves:diving_boots" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["11D754AEDC20B49C"]
+			id: "2CBB2C09880E043A"
+			tasks: [{
+				id: "44C781BAEB75732A"
+				item: { count: 1, id: "alexscaves:magic_conch" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			id: "0B30B71FC3EE4EE3"
+			tasks: [{
+				id: "594B804672F65B20"
+				item: { count: 1, id: "alexscaves:sugar_staff" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			id: "7DB5239A144A4852"
+			tasks: [{
+				id: "7B1AD1369A3B21BF"
+				item: { count: 1, id: "alexscaves:candy_cane_hook" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			id: "42E4B08C43EA0513"
+			tasks: [{
+				id: "0599EE2C511DF212"
+				item: { count: 1, id: "alexscaves:shot_gum" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			icon: {
+				id: "alexscaves:gingerbread_helmet"
+			}
+			id: "7FCC836E648FF20D"
+			tasks: [
+				{
+					id: "39CAE2B909059F4F"
+					item: { count: 1, id: "alexscaves:gingerbread_helmet" }
+					type: "item"
+				}
+				{
+					id: "59492CF18A8C495E"
+					item: { count: 1, id: "alexscaves:gingerbread_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7BEF86C6455981CD"
+					item: { count: 1, id: "alexscaves:gingerbread_leggings" }
+					type: "item"
+				}
+				{
+					id: "332D304238F6F3FC"
+					item: { count: 1, id: "alexscaves:gingerbread_boots" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			id: "7328D28F997F0DE7"
+			tasks: [{
+				id: "5663B3113E40876F"
+				item: { count: 1, id: "alexscaves:sack_of_sating" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5CCD067DDFD2AB40"]
+			id: "2695AA6B8A1B438B"
+			tasks: [{
+				id: "17783976D04BA283"
+				item: { count: 1, id: "alexscaves:frostmint_spear" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["11D754AEDC20B49C"]
+			id: "5584028F7BE95BB1"
+			tasks: [{
+				id: "7B9D7A90807FFBB8"
+				item: { count: 1, id: "alexscaves:immortal_embryo" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["05404D1E69416AE8"]
+			id: "0CB771D09174FA78"
+			tasks: [{
+				id: "193AC86B2DA7D073"
+				item: { count: 1, id: "alexscaves:galena_gauntlet" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["05404D1E69416AE8"]
+			id: "17304860C02C8F31"
+			tasks: [{
+				id: "11EF2EFF6CE135A9"
+				item: { count: 1, id: "alexscaves:resistor_shield" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["05404D1E69416AE8"]
+			id: "433E14CC01381037"
+			tasks: [{
+				id: "2CFACF99542F526B"
+				item: { count: 1, id: "alexscaves:quarry_smasher" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["05404D1E69416AE8"]
+			icon: {
+				id: "alexscaves:hologram_projector"
+			}
+			id: "4ADC773D5853224B"
+			tasks: [
+				{
+					id: "71FD63CA758632F0"
+					item: { count: 1, id: "alexscaves:hologram_projector" }
+					type: "item"
+				}
+				{
+					id: "24EAA7D6CF604E37"
+					item: { count: 1, id: "alexscaves:holocoder" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			id: "0CCFB28C1075EFAE"
+			tasks: [{
+				id: "7D9F4FA6138D72DF"
+				item: { count: 1, id: "alexscaves:extinction_spear" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			id: "179E142484C36E68"
+			tasks: [{
+				id: "09621D22C9564654"
+				item: { count: 1, id: "alexscaves:primitive_club" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			icon: {
+				id: "alexscaves:primordial_helmet"
+			}
+			id: "4AB80E897FE614D8"
+			tasks: [
+				{
+					id: "76B2266DBD665EAC"
+					item: { count: 1, id: "alexscaves:primordial_helmet" }
+					type: "item"
+				}
+				{
+					id: "49BEED208BE1D5BA"
+					item: { count: 1, id: "alexscaves:primordial_tunic" }
+					type: "item"
+				}
+				{
+					id: "61BC99A61DE8E408"
+					item: { count: 1, id: "alexscaves:primordial_pants" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			id: "69E343CD59196585"
+			tasks: [
+				{
+					id: "7F68121E16193F3C"
+					item: { count: 1, id: "alexscaves:amber_monolith" }
+					type: "item"
+				}
+				{
+					id: "36089100F9A1DB03"
+					item: { count: 1, id: "alexscaves:amber_curiosity" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			id: "1A7454F2FB2D3542"
+			tasks: [{
+				id: "2D9B563D27B9E31A"
+				item: { count: 1, id: "alexscaves:tectonic_shard" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["74286B329C3B2B87"]
+			id: "3FD31D874ADBED3A"
+			tasks: [{
+				id: "51006BBACFED8A07"
+				item: { count: 1, id: "alexscaves:nuclear_bomb" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7A4482E538C28763"]
+			id: "3AD82A59F9B6457A"
+			tasks: [{
+				id: "63E40D679F85407A"
+				item: { count: 1, id: "alexscaves:tremorsaurus_egg" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"3FD31D874ADBED3A"
+				"5584028F7BE95BB1"
+				"1A7454F2FB2D3542"
+				"3AD82A59F9B6457A"
+			]
+			id: "2F7C301C66B9B15E"
+			tasks: [{
+				id: "45ECB579F02C98AB"
+				item: { count: 1, id: "alexscaves:tremorzilla_egg" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			id: "439299E06BEC83F1"
+			tasks: [{
+				id: "00D41217E0E6533E"
+				item: { count: 1, id: "occultism:eldritch_chalice" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			id: "5D1B15CA2877E17B"
+			tasks: [{
+				id: "5D46451D0ADA0779"
+				item: { count: 1, id: "occultism:miner_ancient_eldritch" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			id: "114334B747803B18"
+			tasks: [{
+				icon: {
+					id: "occultism:storage_controller_stabilized_dark"
+				}
+				id: "02E00A57092A43A8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:storage_controller_stabilized)item(occultism:storage_controller_stabilized_dark))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2CBBF45B668717A2"]
+			id: "3E53F9763D72E073"
+			tasks: [{
+				id: "54841DF95619C16F"
+				item: { count: 1, id: "iceandfire:bestiary" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			id: "2CBBF45B668717A2"
+			tasks: [{
+				id: "7A9A20F3169D323E"
+				item: { count: 1, id: "iceandfire:manuscript" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3E53F9763D72E073"]
+			id: "67082C44A04D6EB2"
+			tasks: [{
+				id: "742B04375F8236E9"
+				item: { count: 1, id: "iceandfire:lectern" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "265811E032EB3CB2"
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "2141607C16144928"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "26C810384E837261"
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "556596159DBEEA3E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "2C662B24062D6293"
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "683387832B81007A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "6868E5D29613788D"
+			tasks: [{
+				entity: "iceandfire:dread_lich"
+				id: "0E6C3802411CD6B5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "6D20A16F34BCB801"
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "4FA240051F77E9C7"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "3E4863351EE6CAEB"
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "6EE9A6265BA9DB3C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["67082C44A04D6EB2"]
+			id: "01E327D9702293C5"
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "69D0128517BEFAF5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "61DD7D9AFB4186CF"
+			tasks: [{
+				id: "698963D998AB5DA8"
+				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			id: "55ACD3C8F41E4849"
+			tasks: [{
+				id: "0A8B0F2E3CD59A0E"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:draconic" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			id: "000ECF9CD5C69EB5"
+			tasks: [{
+				id: "46BE26FA3EDCA743"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:super_experience" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			id: "0E0AD1A5C1F5B129"
+			tasks: [{
+				id: "1141B171EFE4E2D7"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:iesnium" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			id: "634F721DC451B363"
+			tasks: [{
+				id: "2113330C758E46FC"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:fluix" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -10.0d
+		}
+		{
+			id: "417BFC66E09CB7A1"
+			tasks: [{
+				id: "142387452AD36B39"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:spacial" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			id: "0BB442A3F4A12B9A"
+			tasks: [{
+				id: "771333C798A202A9"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:radioactive" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			id: "41F52EBB84941EE3"
+			tasks: [{
+				id: "6433C4FAF148945B"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:netherite" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			id: "4E6A0A0C4FAA620D"
+			tasks: [{
+				id: "7D4A9F4497C1932F"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:wanna" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			id: "3FCBFF2D72EAEE8A"
+			tasks: [{
+				id: "0E9F3B5405965E8C"
+				item: { components: { "minecraft:entity_data": { id: "productivebees:configurable_bee", type: "productivebees:sculk" } }, count: 1, id: "productivebees:spawn_egg_configurable_bee" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -11.0d
+		}
+		{
+			id: "21D8E3853D7E8ED7"
+			tasks: [{
+				id: "7D54B33350B1DA80"
+				item: { count: 1, id: "productivebees:spawn_egg_resin_bee" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			id: "2E120B0CDC57A61C"
+			tasks: [
+				{
+					id: "59724B268B3F68AA"
+					item: { components: { "productivebees:gene_group": { attribute: "productivity", purity: 100, value: "productivity.very_high" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "54871F41E9BAA46E"
+					item: { components: { "productivebees:gene_group": { attribute: "weather_tolerance", purity: 100, value: "weather_tolerance.any" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "5C67A629CDD710C4"
+					item: { components: { "productivebees:gene_group": { attribute: "behavior", purity: 100, value: "behavior.metaturnal" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "0FF22E53FCD1C877"
+					item: { components: { "productivebees:gene_group": { attribute: "endurance", purity: 100, value: "endurance.strong" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+				{
+					id: "6CC7CB8F477771E8"
+					item: { components: { "productivebees:gene_group": { attribute: "temper", purity: 100, value: "temper.passive" } }, count: 1, id: "productivebees:gene" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			id: "46087484912E0D2D"
+			tasks: [{
+				id: "69EC2A16A48F0289"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "533B2E1274CE5862"
+			tasks: [{
+				id: "14B85DDDBDB6EB5F"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "7DA69B714F21E2D0"
+			tasks: [{
+				id: "14F63E3FF694AE9B"
+				item: { count: 1, id: "create:package_frogport" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["46087484912E0D2D"]
+			id: "7910668623AD2DA2"
+			tasks: [{
+				id: "3F74FAA325585201"
+				item: { count: 1, id: "create:chain_conveyor" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 8.0d
+		}
+		{
+			id: "284445C421C6AA60"
+			tasks: [{
+				id: "2F5EA7960BB54535"
+				item: { count: 1, id: "cataclysm:flame_eye" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: -5.0d
+		}
+		{
+			id: "55ABC22ECF559C29"
+			tasks: [{
+				id: "55C1472DF9F15202"
+				item: { count: 1, id: "cataclysm:void_eye" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: -3.0d
+		}
+		{
+			id: "13CD62BBF1BF31FF"
+			tasks: [{
+				id: "57E2DA9BF4362E32"
+				item: { count: 1, id: "cataclysm:desert_eye" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: -1.0d
+		}
+		{
+			id: "686027C4F443CFB5"
+			tasks: [{
+				id: "4251EF3DBF6FAC9E"
+				item: { count: 1, id: "cataclysm:cursed_eye" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 1.0d
+		}
+		{
+			id: "7EB446BC04825B8D"
+			tasks: [{
+				id: "3310E4B688A240F2"
+				item: { count: 1, id: "cataclysm:abyss_eye" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7EB446BC04825B8D"]
+			id: "46BA6B8F4A79C0DB"
+			tasks: [{
+				id: "506D119CD7C2B9A2"
+				structure: "cataclysm:sunken_city"
+				type: "structure"
+			}]
+			x: -13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46BA6B8F4A79C0DB"]
+			id: "36D64423CCD1E891"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/entity/leviathan/abyss_orb.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "69ADB54DB6C2A84C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["686027C4F443CFB5"]
+			id: "7CB4C2D6700094CF"
+			tasks: [{
+				id: "43BD91ABA7D61BF9"
+				structure: "cataclysm:frosted_prison"
+				type: "structure"
+			}]
+			x: -13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CB4C2D6700094CF"]
+			id: "052850D0021FA0D3"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/entity/soul_flame_strike_sigil.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0212630A4F31C029"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13CD62BBF1BF31FF"]
+			id: "00BDC3CEA82D420F"
+			tasks: [{
+				id: "315FA80B30FB767B"
+				structure: "cataclysm:cursed_pyramid"
+				type: "structure"
+			}]
+			x: -13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["00BDC3CEA82D420F"]
+			id: "51BF603DDD0176CE"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: {
+					id: "cataclysm:sandstorm_in_a_bottle"
+				}
+				id: "5D766177E983DA18"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["55ABC22ECF559C29"]
+			id: "3A7F916DB04225AB"
+			tasks: [{
+				id: "561B0145CF540DEE"
+				structure: "cataclysm:ruined_citadel"
+				type: "structure"
+			}]
+			x: -13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3A7F916DB04225AB"]
+			id: "6D4396F33C397EB0"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: {
+					id: "cataclysm:enderite_block"
+				}
+				id: "3F701E748EBB9D6F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["284445C421C6AA60"]
+			id: "0EF181A6A17C5BAB"
+			tasks: [{
+				id: "4B7C05F3122824A2"
+				structure: "cataclysm:burning_arena"
+				type: "structure"
+			}]
+			x: -13.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0EF181A6A17C5BAB"]
+			id: "0BAC227D08616EC7"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: {
+					components: {
+						"ftbquests:icon": "alexscaves:textures/misc/advancement/icon/convert_nether_biome.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "01481D7CBE9445BD"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["36D64423CCD1E891"]
+			id: "232C30960414051E"
+			tasks: [{
+				id: "5BDC7DFE0D470BA9"
+				item: { count: 1, id: "cataclysm:abyssal_egg" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["36D64423CCD1E891"]
+			id: "78853108D165B907"
+			tasks: [{
+				id: "6207D876F9F62823"
+				item: { count: 1, id: "cataclysm:tidal_claws" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["052850D0021FA0D3"]
+			id: "1DE1B1CFDAA76133"
+			tasks: [{
+				id: "1D68A726AA68B75B"
+				item: { count: 1, id: "cataclysm:soul_render" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["052850D0021FA0D3"]
+			id: "563B3376404697B4"
+			tasks: [{
+				id: "2156867FBD5F4524"
+				item: { count: 1, id: "cataclysm:cursed_bow" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["052850D0021FA0D3"]
+			id: "1542AB6D73D32EB4"
+			tasks: [{
+				id: "57409B80B87D63D4"
+				item: { count: 1, id: "cataclysm:the_annihilator" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["052850D0021FA0D3"]
+			icon: {
+				id: "cataclysm:cursium_helmet"
+			}
+			id: "0E815B1723CEE3A3"
+			tasks: [
+				{
+					id: "122B494C5037011A"
+					item: { count: 1, id: "cataclysm:cursium_helmet" }
+					type: "item"
+				}
+				{
+					id: "1C75B198BDD7F2D9"
+					item: { count: 1, id: "cataclysm:cursium_chestplate" }
+					type: "item"
+				}
+				{
+					id: "660FF80B5D62B68F"
+					item: { count: 1, id: "cataclysm:cursium_leggings" }
+					type: "item"
+				}
+				{
+					id: "12BE9F2E614D7315"
+					item: { count: 1, id: "cataclysm:cursium_boots" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0BAC227D08616EC7"]
+			id: "51D2C8647B8679F2"
+			tasks: [{
+				id: "1ECA475E5DBBEDA2"
+				item: { count: 1, id: "cataclysm:bulwark_of_the_flame" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0BAC227D08616EC7"]
+			id: "21B632BD7C8A6157"
+			tasks: [{
+				id: "2B7EDD9239472B4B"
+				item: { count: 1, id: "cataclysm:blazing_grips" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0BAC227D08616EC7"]
+			id: "286D713B4F58A213"
+			tasks: [{
+				id: "32FD42198B947C19"
+				item: { count: 1, id: "cataclysm:the_immolator" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0BAC227D08616EC7"]
+			icon: {
+				id: "cataclysm:ignitium_helmet"
+			}
+			id: "2E5851E91EF639EC"
+			tasks: [
+				{
+					id: "7224AD810DA0780D"
+					item: { count: 1, id: "cataclysm:ignitium_helmet" }
+					type: "item"
+				}
+				{
+					id: "67933232E5FCC271"
+					item: { count: 1, id: "cataclysm:ignitium_chestplate" }
+					type: "item"
+				}
+				{
+					id: "2BF9085F8342866C"
+					item: { count: 1, id: "cataclysm:ignitium_leggings" }
+					type: "item"
+				}
+				{
+					id: "0687CE229E0224A4"
+					item: { count: 1, id: "cataclysm:ignitium_boots" }
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6D4396F33C397EB0"]
+			id: "6D22067DA11599F2"
+			tasks: [{
+				id: "72B9D31DE84740AA"
+				item: { count: 1, id: "cataclysm:gauntlet_of_guard" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["51BF603DDD0176CE"]
+			id: "4BC4FB891E7CBF92"
+			tasks: [{
+				id: "2656D42EDF7243EB"
+				item: { count: 1, id: "cataclysm:wrath_of_the_desert" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["51BF603DDD0176CE"]
+			id: "0BF4CA834E5F898C"
+			tasks: [{
+				id: "3880701D0D841122"
+				item: { count: 1, id: "cataclysm:gauntlet_of_maelstrom" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["51BF603DDD0176CE"]
+			id: "1B7B1926A2D785EB"
+			tasks: [{
+				id: "124293B06C603AB5"
+				item: { count: 1, id: "cataclysm:remnant_skull" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
 		}
 	]
 }

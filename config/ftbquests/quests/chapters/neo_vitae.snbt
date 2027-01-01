@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "neo_vitae"
 	group: "6F1436ACE771B85F"
+	hide_quest_until_deps_complete: true
 	icon: {
 		id: "neovitae:ara_vitae"
 	}
@@ -291,6 +292,9 @@
 				"3FF358126AC608C1"
 				"65CB28DC526C67FC"
 			]
+			icon: {
+				id: "neovitae:sentient_helmet"
+			}
 			id: "193CE2368F568C4F"
 			tasks: [
 				{

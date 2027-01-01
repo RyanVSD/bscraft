@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "ars_nouveau"
 	group: "6F1436ACE771B85F"
+	hide_quest_until_deps_complete: true
 	icon: {
 		id: "ars_nouveau:sourceberry_bush"
 	}
@@ -90,6 +91,7 @@
 			y: -2.5d
 		}
 		{
+			dependencies: ["0DFF5D2F7956D017"]
 			id: "4D1E830152122DFD"
 			tasks: [{
 				id: "6509711E75824C78"
@@ -111,6 +113,7 @@
 			y: -2.5d
 		}
 		{
+			dependencies: ["0DFF5D2F7956D017"]
 			id: "422E7AB38126BDB8"
 			tasks: [{
 				id: "46D98B7C28EFC316"

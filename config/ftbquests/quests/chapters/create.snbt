@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "create"
 	group: "6FA16E0457753DB1"
+	hide_quest_until_deps_complete: true
 	icon: {
 		id: "create:wrench"
 	}
